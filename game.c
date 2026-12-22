@@ -5,22 +5,11 @@
 #include <string.h>
 #include <time.h>
 
-static const long PRIZE[N_LANGS][N_LEVELS] = {
-  /* EN — dollar ladder */
-  {100, 200, 300, 500, 1000,
-   2000, 4000, 8000, 16000, 32000,
-   64000, 125000, 250000, 500000, 1000000},
-  /* PL — złoty ladder */
-  {100, 200, 300, 500, 1000,
-   2000, 4000, 8000, 16000, 32000,
-   64000, 125000, 250000, 500000, 1000000},
-  /* DE — euro ladder */
-  {50, 100, 200, 300, 500,
-   1000, 2000, 4000, 8000, 16000,
-   32000, 64000, 125000, 500000, 1000000}
-};
+static const int SAFE_AFTER[N_SAFE] = {2, 8}; /* after questions 3 and 9 */
 
-static const int SAFE_AFTER[N_SAFE] = {4, 9}; /* 0-based question indices */
+static const char *RANK_NAME[N_RANKS] = {
+  "Discipulus", "Scholaris", "Baccalaureus", "Magister", "Doctor"
+};
 
 void game_seed(Game *g, unsigned seed) {
   g->rng = seed ? seed : 1u;
@@ -36,10 +25,18 @@ static int rand_n(Game *g, int n) {
   return game_rand(g) % n;
 }
 
-long game_prize(int lang, int level_index) {
-  if (lang < 0 || lang >= N_LANGS) lang = LANG_EN;
-  if (level_index < 0 || level_index >= N_LEVELS) return 0;
-  return PRIZE[lang][level_index];
+const char *game_rank_name(int rank) {
+  if (rank < 0) rank = 0;
+  if (rank >= N_RANKS) rank = N_RANKS - 1;
+  return RANK_NAME[rank];
+}
+
+int game_rank_for_corrects(int corrects) {
+  if (corrects >= 12) return RANK_DOCTOR;
+  if (corrects >= 9) return RANK_MAGISTER;
+  if (corrects >= 6) return RANK_BACCALAUREUS;
+  if (corrects >= 3) return RANK_SCHOLARIS;
+  return RANK_DISCIPULUS;
 }
 
 int game_is_safe_level(int level_index) {
@@ -50,56 +47,26 @@ int game_is_safe_level(int level_index) {
   return 0;
 }
 
-int game_prize_lang(const Game *g) {
-  int lang = g->run_lang;
-  if (lang < 0 || lang >= N_LANGS) lang = g->lang;
-  if (lang < 0 || lang >= N_LANGS) lang = LANG_EN;
-  return lang;
+int game_held_rank(const Game *g) {
+  return game_rank_for_corrects(game_corrects(g));
 }
 
-long game_current_question_prize(const Game *g) {
-  if (g->level < 0 || g->level >= N_LEVELS) return 0;
-  return game_prize(game_prize_lang(g), g->level);
+int game_walk_rank(const Game *g) {
+  if (g->level <= 0) return RANK_DISCIPULUS;
+  return game_rank_for_corrects(g->level);
 }
 
-long game_walk_amount(const Game *g) {
-  if (g->level <= 0) return 0;
-  return game_prize(game_prize_lang(g), g->level - 1);
-}
-
-long game_wrong_amount(const Game *g) {
-  int i;
-  long best = 0;
+int game_wrong_rank(const Game *g) {
+  int i, best = 0;
   for (i = 0; i < N_SAFE; i++) {
-    if (g->level > SAFE_AFTER[i]) {
-      best = game_prize(game_prize_lang(g), SAFE_AFTER[i]);
-    }
+    if (g->level > SAFE_AFTER[i]) best = SAFE_AFTER[i] + 1;
   }
-  return best;
-}
-
-long game_guaranteed(const Game *g) {
-  return game_wrong_amount(g);
+  return game_rank_for_corrects(best);
 }
 
 int game_corrects(const Game *g) {
   if (g->status == GAME_WON) return N_LEVELS;
   return g->level;
-}
-
-static void group_digits(char *dst, int dstsz, long n, char sep) {
-  char tmp[32];
-  int i, len, out, pad;
-  snprintf(tmp, sizeof(tmp), "%ld", n < 0 ? -n : n);
-  len = (int)strlen(tmp);
-  out = 0;
-  if (n < 0 && out + 1 < dstsz) dst[out++] = '-';
-  for (i = 0; i < len && out + 1 < dstsz; i++) {
-    pad = len - i;
-    if (i > 0 && pad % 3 == 0) dst[out++] = sep;
-    dst[out++] = tmp[i];
-  }
-  dst[out] = '\0';
 }
 
 void game_format_date(long when, char *buf, int bufsz) {
@@ -118,21 +85,6 @@ void game_format_date(long when, char *buf, int bufsz) {
   }
   snprintf(buf, (size_t)bufsz, "%04d-%02d-%02d", tm->tm_year + 1900, tm->tm_mon + 1,
            tm->tm_mday);
-}
-
-void game_format_money(int lang, long amount, char *buf, int bufsz) {
-  char num[40];
-  if (!buf || bufsz <= 0) return;
-  if (lang == LANG_PL) {
-    group_digits(num, sizeof(num), amount, ' ');
-    snprintf(buf, (size_t)bufsz, "%s zł", num);
-  } else if (lang == LANG_DE) {
-    group_digits(num, sizeof(num), amount, '.');
-    snprintf(buf, (size_t)bufsz, "%s €", num);
-  } else {
-    group_digits(num, sizeof(num), amount, ',');
-    snprintf(buf, (size_t)bufsz, "$%s", num);
-  }
 }
 
 void game_set_lang(Game *g, int lang) {
@@ -173,7 +125,7 @@ static void shuffle_order(Game *g) {
   }
 }
 
-static void deal_question(Game *g) {
+static void deal_question(Game *g, int avoid) {
   int n = questions_count(g->level);
   int i, idx, tries, pick;
   int pool[256];
@@ -185,14 +137,19 @@ static void deal_question(Game *g) {
   }
   if (n > 256) n = 256;
 
-  for (tries = 0; tries < 2; tries++) {
+  for (tries = 0; tries < 3; tries++) {
     pool_n = 0;
     for (i = 0; i < n; i++) {
+      if (i == avoid) continue;
       if (tries == 0 && in_recent(g, g->level, i)) continue;
       pool[pool_n++] = i;
     }
     if (pool_n > 0) break;
-    g->recent_n[g->level] = 0;
+    if (tries == 1) g->recent_n[g->level] = 0;
+  }
+  if (pool_n <= 0) {
+    g->status = GAME_LOST;
+    return;
   }
   pick = pool[rand_n(g, pool_n)];
   idx = pick;
@@ -203,8 +160,6 @@ static void deal_question(Game *g) {
   shuffle_order(g);
   for (i = 0; i < N_ANSWERS; i++) g->hidden[i] = 0;
   g->selected = -1;
-  g->friend_slot = -1;
-  for (i = 0; i < N_ANSWERS; i++) g->audience_pct[i] = 0;
 }
 
 void game_init(Game *g, int lang, unsigned seed) {
@@ -213,7 +168,6 @@ void game_init(Game *g, int lang, unsigned seed) {
   game_set_lang(g, lang);
   g->run_lang = g->lang;
   g->selected = -1;
-  g->friend_slot = -1;
 }
 
 void game_new_round(Game *g) {
@@ -225,7 +179,7 @@ void game_new_round(Game *g) {
   int score_n = g->score_n;
   int games = g->games_played;
   int best = g->best_level;
-  int perfects = g->perfects;
+  int doctors = g->doctors;
   memcpy(recent, g->recent, sizeof(recent));
   memcpy(recent_n, g->recent_n, sizeof(recent_n));
   memcpy(scores, g->scores, sizeof(scores));
@@ -236,15 +190,14 @@ void game_new_round(Game *g) {
   g->score_n = score_n;
   g->games_played = games;
   g->best_level = best;
-  g->perfects = perfects;
+  g->doctors = doctors;
   memcpy(g->recent, recent, sizeof(recent));
   memcpy(g->recent_n, recent_n, sizeof(recent_n));
   memcpy(g->scores, scores, sizeof(scores));
   g->selected = -1;
-  g->friend_slot = -1;
   g->in_progress = 1;
   g->awaiting_advance = 0;
-  deal_question(g);
+  deal_question(g, -1);
 }
 
 void game_clear_progress(Game *g) {
@@ -261,11 +214,11 @@ int game_can_resume(const Game *g) {
 
 void game_finish(Game *g, long when) {
   int reached = game_corrects(g);
-  long pay = game_payout(g);
+  int rank = game_payout_rank(g);
   g->games_played++;
   if (reached > g->best_level) g->best_level = reached;
-  if (g->status == GAME_WON) g->perfects++;
-  if (pay > 0) game_add_score(g, pay, when, game_prize_lang(g), reached);
+  if (g->status == GAME_WON) g->doctors++;
+  if (reached > 0 || rank > RANK_DISCIPULUS) game_add_score(g, rank, when, g->lang, reached);
   g->in_progress = 0;
   g->awaiting_advance = 0;
 }
@@ -329,14 +282,14 @@ void game_advance(Game *g) {
   }
   g->level++;
   g->awaiting_advance = 0;
-  deal_question(g);
+  deal_question(g, -1);
 }
 
-long game_payout(const Game *g) {
-  if (g->status == GAME_WON) return game_prize(g->lang, N_LEVELS - 1);
-  if (g->status == GAME_WALKED) return game_walk_amount(g);
-  if (g->status == GAME_LOST) return game_wrong_amount(g);
-  return 0;
+int game_payout_rank(const Game *g) {
+  if (g->status == GAME_WON) return RANK_DOCTOR;
+  if (g->status == GAME_WALKED) return game_walk_rank(g);
+  if (g->status == GAME_LOST) return game_wrong_rank(g);
+  return game_held_rank(g);
 }
 
 void game_walk_away(Game *g) {
@@ -344,125 +297,63 @@ void game_walk_away(Game *g) {
   g->status = GAME_WALKED;
 }
 
-int game_use_5050(Game *g) {
+int game_use_nota(Game *g) {
+  if (g->status != GAME_PLAYING) return 0;
+  if (g->used_nota) return 1; /* already granted: allow a re-read */
+  g->used_nota = 1;
+  return 1;
+}
+
+int game_use_una(Game *g) {
   int wrong[N_ANSWERS];
-  int n = 0, i, a, t;
-  if (g->status != GAME_PLAYING || g->used_5050) return 0;
+  int n = 0, i;
+  if (g->status != GAME_PLAYING || g->used_una) return 0;
   for (i = 0; i < N_ANSWERS; i++) {
-    if (i != game_correct_slot(g)) wrong[n++] = i;
+    if (!g->hidden[i] && i != game_correct_slot(g)) wrong[n++] = i;
   }
-  if (n < 2) return 0;
-  /* pick two wrong slots to hide */
-  for (i = n - 1; i > 0; i--) {
-    a = rand_n(g, i + 1);
-    t = wrong[i];
-    wrong[i] = wrong[a];
-    wrong[a] = t;
-  }
-  g->hidden[wrong[0]] = 1;
-  g->hidden[wrong[1]] = 1;
+  if (n < 1) return 0;
+  g->hidden[wrong[rand_n(g, n)]] = 1;
   if (g->selected >= 0 && g->hidden[g->selected]) g->selected = -1;
-  g->used_5050 = 1;
+  g->used_una = 1;
   return 1;
 }
 
-int game_use_phone(Game *g) {
-  int correct, roll, i, n, pool[N_ANSWERS];
-  int accuracy; /* percent */
-  if (g->status != GAME_PLAYING || g->used_phone) return 0;
-  correct = game_correct_slot(g);
-  if (g->level <= 4) accuracy = 92;
-  else if (g->level <= 9) accuracy = 72;
-  else if (g->level <= 12) accuracy = 48;
-  else accuracy = 28;
-  roll = rand_n(g, 100);
-  if (roll < accuracy) {
-    g->friend_slot = correct;
-    g->friend_sure = (g->level <= 4) ? 2 : (g->level <= 9 ? 1 : 0);
-  } else {
-    n = 0;
-    for (i = 0; i < N_ANSWERS; i++) {
-      if (!g->hidden[i] && i != correct) pool[n++] = i;
-    }
-    g->friend_slot = n ? pool[rand_n(g, n)] : correct;
-    g->friend_sure = 0;
-  }
-  if (g->friend_slot == correct && g->level <= 9) g->friend_sure = (g->level <= 4) ? 2 : 1;
-  g->used_phone = 1;
+int game_use_alia(Game *g) {
+  int prev;
+  if (g->status != GAME_PLAYING || g->used_alia) return 0;
+  if (questions_count(g->level) < 2) return 0;
+  prev = g->q_index;
+  deal_question(g, prev);
+  g->used_alia = 1;
   return 1;
 }
 
-int game_use_audience(Game *g) {
-  int correct, i, remain, share, visible, min_wrong;
-  int weights[N_ANSWERS];
-  int bias;
-  if (g->status != GAME_PLAYING || g->used_audience) return 0;
-  correct = game_correct_slot(g);
-  if (g->level <= 4) bias = 70 + rand_n(g, 21);      /* 70-90 */
-  else if (g->level <= 9) bias = 45 + rand_n(g, 21); /* 45-65 */
-  else if (g->level <= 12) bias = 28 + rand_n(g, 18);/* 28-45 */
-  else bias = 18 + rand_n(g, 18);                    /* 18-35, can lose */
-
-  visible = 0;
-  for (i = 0; i < N_ANSWERS; i++) if (!g->hidden[i]) visible++;
-  if (visible < 1) visible = 1;
-
-  for (i = 0; i < N_ANSWERS; i++) weights[i] = 0;
-  if (g->hidden[correct]) bias = 0;
-  weights[correct] = bias;
-  remain = 100 - bias;
-  min_wrong = (visible > 1) ? 1 : 0;
-  for (i = 0; i < N_ANSWERS; i++) {
-    if (g->hidden[i] || i == correct) continue;
-    visible--;
-    if (visible <= 0) {
-      weights[i] = remain;
-      remain = 0;
-    } else {
-      share = (remain > min_wrong) ? rand_n(g, remain - min_wrong + 1) : 0;
-      if (share < min_wrong) share = min_wrong;
-      if (share > remain) share = remain;
-      weights[i] = share;
-      remain -= share;
-    }
-  }
-  if (remain > 0) {
-    if (!g->hidden[correct]) weights[correct] += remain;
-    else {
-      for (i = 0; i < N_ANSWERS; i++) {
-        if (!g->hidden[i]) { weights[i] += remain; break; }
-      }
-    }
-  }
-  for (i = 0; i < N_ANSWERS; i++) {
-    g->audience_pct[i] = g->hidden[i] ? 0 : weights[i];
-  }
-  g->used_audience = 1;
-  return 1;
+static int score_better(const ScoreEntry *a, const ScoreEntry *b) {
+  if (a->rank != b->rank) return a->rank > b->rank;
+  return a->level > b->level;
 }
 
-void game_add_score(Game *g, long amount, long when, int lang, int level) {
+void game_add_score(Game *g, int rank, long when, int lang, int level) {
   int i, j;
-  if (amount <= 0) return;
+  ScoreEntry key;
+  if (rank < 0) rank = 0;
+  if (rank >= N_RANKS) rank = N_RANKS - 1;
   if (lang < 0 || lang >= N_LANGS) lang = LANG_EN;
+  key.rank = rank;
+  key.when = when;
+  key.lang = lang;
+  key.level = level;
   if (g->score_n < N_SCORES) {
-    g->scores[g->score_n].amount = amount;
-    g->scores[g->score_n].when = when;
-    g->scores[g->score_n].lang = lang;
-    g->scores[g->score_n].level = level;
-    g->score_n++;
-  } else if (amount > g->scores[N_SCORES - 1].amount) {
-    g->scores[N_SCORES - 1].amount = amount;
-    g->scores[N_SCORES - 1].when = when;
-    g->scores[N_SCORES - 1].lang = lang;
-    g->scores[N_SCORES - 1].level = level;
+    g->scores[g->score_n++] = key;
+  } else if (score_better(&key, &g->scores[N_SCORES - 1])) {
+    g->scores[N_SCORES - 1] = key;
   } else {
     return;
   }
   for (i = 1; i < g->score_n; i++) {
-    ScoreEntry key = g->scores[i];
+    key = g->scores[i];
     j = i - 1;
-    while (j >= 0 && g->scores[j].amount < key.amount) {
+    while (j >= 0 && score_better(&key, &g->scores[j])) {
       g->scores[j + 1] = g->scores[j];
       j--;
     }
@@ -481,25 +372,21 @@ int game_save(const Game *g, const char *path) {
   fprintf(f, "rng=%u\n", g->rng);
   fprintf(f, "games=%d\n", g->games_played);
   fprintf(f, "best=%d\n", g->best_level);
-  fprintf(f, "perfects=%d\n", g->perfects);
+  fprintf(f, "doctors=%d\n", g->doctors);
   fprintf(f, "in_progress=%d\n", g->in_progress);
   fprintf(f, "awaiting=%d\n", g->awaiting_advance);
   fprintf(f, "status=%d\n", g->status);
   fprintf(f, "level=%d\n", g->level);
   fprintf(f, "q_index=%d\n", g->q_index);
   fprintf(f, "selected=%d\n", g->selected);
-  fprintf(f, "used_5050=%d\n", g->used_5050);
-  fprintf(f, "used_phone=%d\n", g->used_phone);
-  fprintf(f, "used_audience=%d\n", g->used_audience);
-  fprintf(f, "friend_slot=%d\n", g->friend_slot);
-  fprintf(f, "friend_sure=%d\n", g->friend_sure);
+  fprintf(f, "used_nota=%d\n", g->used_nota);
+  fprintf(f, "used_una=%d\n", g->used_una);
+  fprintf(f, "used_alia=%d\n", g->used_alia);
   fprintf(f, "order=%d,%d,%d,%d\n", g->order[0], g->order[1], g->order[2], g->order[3]);
   fprintf(f, "hidden=%d,%d,%d,%d\n", g->hidden[0], g->hidden[1], g->hidden[2], g->hidden[3]);
-  fprintf(f, "audience=%d,%d,%d,%d\n", g->audience_pct[0], g->audience_pct[1],
-          g->audience_pct[2], g->audience_pct[3]);
   fprintf(f, "scores=%d\n", g->score_n);
   for (i = 0; i < g->score_n; i++) {
-    fprintf(f, "score%d=%ld,%ld,%d,%d\n", i, g->scores[i].amount, g->scores[i].when,
+    fprintf(f, "score%d=%d,%ld,%d,%d\n", i, g->scores[i].rank, g->scores[i].when,
             g->scores[i].lang, g->scores[i].level);
   }
   for (L = 0; L < N_LEVELS; L++) {
@@ -556,8 +443,8 @@ int game_load(Game *g, const char *path) {
       g->games_played = atoi(eq);
     } else if (strcmp(line, "best") == 0) {
       g->best_level = atoi(eq);
-    } else if (strcmp(line, "perfects") == 0) {
-      g->perfects = atoi(eq);
+    } else if (strcmp(line, "doctors") == 0) {
+      g->doctors = atoi(eq);
     } else if (strcmp(line, "in_progress") == 0) {
       g->in_progress = atoi(eq);
     } else if (strcmp(line, "awaiting") == 0) {
@@ -570,35 +457,27 @@ int game_load(Game *g, const char *path) {
       g->q_index = atoi(eq);
     } else if (strcmp(line, "selected") == 0) {
       g->selected = atoi(eq);
-    } else if (strcmp(line, "used_5050") == 0) {
-      g->used_5050 = atoi(eq);
-    } else if (strcmp(line, "used_phone") == 0) {
-      g->used_phone = atoi(eq);
-    } else if (strcmp(line, "used_audience") == 0) {
-      g->used_audience = atoi(eq);
-    } else if (strcmp(line, "friend_slot") == 0) {
-      g->friend_slot = atoi(eq);
-    } else if (strcmp(line, "friend_sure") == 0) {
-      g->friend_sure = atoi(eq);
+    } else if (strcmp(line, "used_nota") == 0) {
+      g->used_nota = atoi(eq);
+    } else if (strcmp(line, "used_una") == 0) {
+      g->used_una = atoi(eq);
+    } else if (strcmp(line, "used_alia") == 0) {
+      g->used_alia = atoi(eq);
     } else if (strcmp(line, "order") == 0) {
       sscanf(eq, "%d,%d,%d,%d", &g->order[0], &g->order[1], &g->order[2], &g->order[3]);
     } else if (strcmp(line, "hidden") == 0) {
       sscanf(eq, "%d,%d,%d,%d", &g->hidden[0], &g->hidden[1], &g->hidden[2], &g->hidden[3]);
-    } else if (strcmp(line, "audience") == 0) {
-      sscanf(eq, "%d,%d,%d,%d", &g->audience_pct[0], &g->audience_pct[1],
-             &g->audience_pct[2], &g->audience_pct[3]);
     } else if (strcmp(line, "scores") == 0) {
       g->score_n = atoi(eq);
       if (g->score_n < 0) g->score_n = 0;
       if (g->score_n > N_SCORES) g->score_n = N_SCORES;
     } else if (strncmp(line, "score", 5) == 0) {
       int idx = atoi(line + 5);
-      long amount = 0, when = 0;
-      int slang = 0, slev = 0;
+      int rank = 0, slang = 0, slev = 0;
+      long when = 0;
       if (idx >= 0 && idx < N_SCORES) {
-        if (sscanf(eq, "%ld,%ld,%d,%d", &amount, &when, &slang, &slev) < 2)
-          sscanf(eq, "%ld,%ld", &amount, &when);
-        g->scores[idx].amount = amount;
+        sscanf(eq, "%d,%ld,%d,%d", &rank, &when, &slang, &slev);
+        g->scores[idx].rank = rank;
         g->scores[idx].when = when;
         g->scores[idx].lang = (slang >= 0 && slang < N_LANGS) ? slang : LANG_EN;
         g->scores[idx].level = slev;

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write a high-contrast 256x256 launcher PNG (white field, black diamond, ladder)."""
+"""Write a high-contrast 256x256 launcher PNG (parchment field, ink tablet, Q)."""
 from __future__ import annotations
 
 import os
@@ -14,29 +14,33 @@ def chunk(tag: bytes, data: bytes) -> bytes:
 
 def main() -> None:
     n = 256
+    parchment = (243, 237, 224)
+    ink = (28, 20, 12)
+    accent = (140, 59, 42)
     rows = []
-    cx = cy = n / 2
     for y in range(n):
-        row = [255] * (n * 3)
+        row = []
         for x in range(n):
-            dx = abs(x - cx) / 92.0
-            dy = abs(y - cy + 8) / 118.0
-            in_d = dx + dy <= 1.0
-            edge = abs(dx + dy - 1.0) < 0.035
-            ladder = False
-            # two rails
-            if 78 <= y <= 186 and ((88 <= x <= 100) or (156 <= x <= 168)):
-                ladder = True
-            # five rungs
-            if 100 <= x <= 156:
-                for ry in (86, 108, 130, 152, 174):
-                    if ry <= y <= ry + 8:
-                        ladder = True
-            i = x * 3
-            if in_d:
-                row[i : i + 3] = (0, 0, 0) if not ladder else (255, 255, 255)
-            if edge:
-                row[i : i + 3] = (0, 0, 0)
+            rgb = parchment
+            # outer tablet
+            if 28 <= x <= 227 and 28 <= y <= 227:
+                rgb = ink
+            if 40 <= x <= 215 and 40 <= y <= 215:
+                rgb = parchment
+            # meander bars
+            if 48 <= y <= 56 and 52 <= x <= 203:
+                rgb = accent if ((x // 10) % 2 == 0) else ink
+            if 200 <= y <= 208 and 52 <= x <= 203:
+                rgb = accent if ((x // 10) % 2 == 0) else ink
+            # crude Q
+            cx, cy, r = 128, 124, 46
+            dx, dy = x - cx, y - cy
+            d2 = dx * dx + dy * dy
+            if 34 * 34 <= d2 <= 46 * 46:
+                rgb = ink
+            if 150 <= x <= 168 and 150 <= y <= 188 and abs((x - 150) - (y - 150)) < 8:
+                rgb = ink
+            row.extend(rgb)
         rows.append(b"\x00" + bytes(row))
     raw = b"".join(rows)
     png = b"\x89PNG\r\n\x1a\n"
@@ -44,7 +48,7 @@ def main() -> None:
     png += chunk(b"IDAT", zlib.compress(raw, 9))
     png += chunk(b"IEND", b"")
     here = os.path.dirname(os.path.abspath(__file__))
-    out = os.path.join(os.path.dirname(here), "quizladder.png")
+    out = os.path.join(os.path.dirname(here), "quaestio.png")
     with open(out, "wb") as f:
         f.write(png)
     print("wrote", out, len(png), "bytes")

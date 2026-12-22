@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.21)
 
 #   cmake -DCMAKE_TOOLCHAIN_FILE=/SDK/share/cmake/arm_conf.cmake ..
 
-project(quizladder C)
+project(quaestio C)
 
 if(NOT CMAKE_CROSSCOMPILING)
   message(WARNING "PocketBook toolchain missing. "
@@ -35,14 +35,14 @@ endforeach()
 
 include_directories(${CMAKE_SOURCE_DIR})
 
-add_executable(quizladder.app
+add_executable(quaestio.app
   main.c
   game.c
   i18n.c
   questions.c
 )
 
-target_link_libraries(quizladder.app
+target_link_libraries(quaestio.app
   inkview
   freetype
   pthread
@@ -51,9 +51,9 @@ target_link_libraries(quizladder.app
   z
 )
 
-if(EXISTS "${CMAKE_SOURCE_DIR}/quizladder.png")
-  add_custom_command(TARGET quizladder.app POST_BUILD
+if(EXISTS "${CMAKE_SOURCE_DIR}/quaestio.png")
+  add_custom_command(TARGET quaestio.app POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy
-      "${CMAKE_SOURCE_DIR}/quizladder.png"
-      "${CMAKE_BINARY_DIR}/quizladder.png")
+      "${CMAKE_SOURCE_DIR}/quaestio.png"
+      "${CMAKE_BINARY_DIR}/quaestio.png")
 endif()

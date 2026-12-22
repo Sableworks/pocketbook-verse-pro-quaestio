@@ -3,124 +3,118 @@
 #include "questions.h"
 
 static const char *T[STR_COUNT][N_LANGS] = {
-  {"Quiz Ladder", "Quiz Ladder", "Quiz Ladder"},
-  {"15 questions. 3 helps. Climb the ladder.",
-   "15 pytań. 3 podpowiedzi. Wejdź na szczyt.",
-   "15 Fragen. 3 Hilfen. Die Leiter hinauf."},
+  {"Quaestio", "Quaestio", "Quaestio"},
+  {"Twelve questions. Three helps. Five ranks.",
+   "Dwanaście pytań. Trzy pomoce. Pięć rang.",
+   "Zwölf Fragen. Drei Hilfen. Fünf Ränge."},
   {"made by Mateusz Blumensztajn (Sableworks)",
    "made by Mateusz Blumensztajn (Sableworks)",
    "made by Mateusz Blumensztajn (Sableworks)"},
-  {"Play", "Graj", "Spielen"},
+  {"Enter", "Wejdź", "Eintreten"},
   {"Resume", "Wznów", "Fortsetzen"},
   {"Language", "Język", "Sprache"},
   {"How to play", "Jak grać", "So wird gespielt"},
-  {"High scores", "Rekordy", "Bestenliste"},
+  {"Roll of honour", "Tablica", "Ehrentafel"},
   {"Exit", "Wyjście", "Beenden"},
   {"Back", "Wstecz", "Zurück"},
   {"Continue", "Dalej", "Weiter"},
-  {"Main menu", "Menu główne", "Hauptmenü"},
+  {"Hall", "Atrium", "Halle"},
   {"OK", "OK", "OK"},
   {"Yes", "Tak", "Ja"},
   {"No", "Nie", "Nein"},
-  {"Walk away", "Rezygnuję", "Aussteigen"},
-  {"Walk away with this prize?",
-   "Zrezygnować z tej wygranej?",
-   "Mit diesem Gewinn aussteigen?"},
-  {"Walk away with nothing?",
-   "Zrezygnować bez wygranej?",
-   "Ohne Gewinn aussteigen?"},
-  {"Lock this answer?",
-   "Zatwierdzić tę odpowiedź?",
-   "Diese Antwort festlegen?"},
-  {"Correct!", "Dobrze!", "Richtig!"},
-  {"Wrong answer", "Błędna odpowiedź", "Falsche Antwort"},
-  {"You climbed the ladder!",
-   "Wszedłeś na szczyt drabinki!",
-   "Sie haben die Leiter erklommen!"},
-  {"TOP RUNG", "SZCZYT", "SPITZE"},
-  {"You leave with", "Odchodzisz z", "Sie gehen mit"},
-  {"You have won", "Wygrywasz", "Sie haben gewonnen"},
-  {"The correct answer was",
-   "Prawidłowa odpowiedź to",
-   "Die richtige Antwort war"},
-  {"No scores yet. Play a game!",
-   "Brak wyników. Zagraj partię!",
-   "Noch keine Ergebnisse. Spielen Sie!"},
-  {"50:50", "50:50", "50:50"},
-  {"Phone", "Telefon", "Telefon"},
-  {"Audience", "Publiczność", "Publikum"},
-  {"Your friend is sure:",
-   "Przyjaciel jest pewien:",
-   "Ihr Freund ist sicher:"},
-  {"Your friend thinks:",
-   "Przyjaciel uważa:",
-   "Ihr Freund denkt:"},
-  {"Your friend is guessing:",
-   "Przyjaciel zgaduje:",
-   "Ihr Freund tippt:"},
-  {"The audience voted",
-   "Publiczność zagłosowała",
-   "Das Publikum hat abgestimmt"},
-  {"Question %d of 15", "Pytanie %d z 15", "Frage %d von 15"},
-  {"Playing for", "Grasz o", "Sie spielen um"},
-  {"Guaranteed so far", "Gwarantowane dotąd", "Bisher garantiert"},
-  {"Safe haven!", "Próg gwarantowany!", "Sicherheitsstufe!"},
-  {"That prize is now yours even if you miss later.",
-   "Ta kwota zostaje, nawet jeśli później się pomylisz.",
-   "Dieser Betrag bleibt Ihnen, auch wenn Sie später danebenliegen."},
-  {"Let's see…", "Sprawdźmy…", "Mal sehen…"},
-  {"Ladder", "Drabinka", "Leiter"},
-  {"Games: %d", "Partie: %d", "Spiele: %d"},
+  {"Leave", "Odejdź", "Gehen"},
+  {"Leave with this rank?",
+   "Odejść z tą rangą?",
+   "Mit diesem Rang gehen?"},
+  {"Leave as Discipulus?",
+   "Odejść jako Discipulus?",
+   "Als Discipulus gehen?"},
+  {"Seal this answer?",
+   "Pieczętować tę odpowiedź?",
+   "Diese Antwort siegeln?"},
+  {"Well answered.", "Dobra odpowiedź.", "Gut geantwortet."},
+  {"Not so.", "Nie tak.", "Nicht so."},
+  {"The examination is complete.",
+   "Egzamin zakończony.",
+   "Die Prüfung ist vollendet."},
+  {"DOCTOR", "DOCTOR", "DOCTOR"},
+  {"You leave as", "Odchodzisz jako", "Sie gehen als"},
+  {"You hold", "Masz rangę", "Sie halten"},
+  {"The true answer was",
+   "Prawdziwa odpowiedź to",
+   "Die wahre Antwort war"},
+  {"No names yet. Sit the examination.",
+   "Brak wpisów. Podejdź do egzaminu.",
+   "Noch keine Namen. Legen Sie die Prüfung ab."},
+  {"Nota", "Nota", "Nota"},
+  {"Una", "Una", "Una"},
+  {"Alia", "Alia", "Alia"},
+  {"A note from the margin",
+   "Nota z marginesu",
+   "Eine Randbemerkung"},
+  {"Quaestio %d of 12", "Quaestio %d z 12", "Quaestio %d von 12"},
+  {"Sitting for", "Zdajesz na", "Sie prüfen für"},
+  {"Held so far", "Dotąd", "Bisher"},
+  {"A rank is conferred.", "Nadano rangę.", "Ein Rang wird verliehen."},
+  {"This rank stays yours if a later answer fails.",
+   "Ta ranga zostaje, nawet jeśli później się pomylisz.",
+   "Dieser Rang bleibt Ihnen, auch wenn eine spätere Antwort fällt."},
+  {"Let us see…", "Sprawdźmy…", "Sehen wir…"},
+  {"Ranks", "Rangi", "Ränge"},
+  {"Sittings: %d", "Podejścia: %d", "Prüfungen: %d"},
   {"Best: question %d", "Najlepiej: pytanie %d", "Beste: Frage %d"},
-  {"Perfect runs: %d", "Pełne partie: %d", "Volle Läufe: %d"},
-  {"Answer 15 questions, each harder than the last.\n\n"
-   "A, B, C, D — pick one, then confirm.\n\n"
+  {"Doctors: %d", "Doctores: %d", "Doctores: %d"},
+  {"Answer 12 questions, each harder than the last.\n\n"
+   "A, B, C, D — choose one, then seal it.\n\n"
    "Helps (once each):\n"
-   "• 50:50 — two wrong answers go\n"
-   "• Phone — a hint, not a guarantee\n"
-   "• Audience — a vote; weaker near the top\n\n"
-   "Walk away to keep the last prize you won.\n"
-   "A wrong answer drops you to the last safe haven "
-   "(question 5 or 10). Miss before question 5 and you leave with nothing.\n\n"
-   "Tap the prize to open the money ladder.\n"
-   "Home saves the run — you can resume later.\n\n"
-   "Hardware: ◄ ► choose  ·  OK confirm  ·  Back walk away  ·  Menu leave  ·  Home exit",
-   "Odpowiedz na 15 coraz trudniejszych pytań.\n\n"
-   "A, B, C, D — wybierz, potem potwierdź.\n\n"
-   "Podpowiedzi (każda raz):\n"
-   "• 50:50 — odpadają dwie błędne\n"
-   "• Telefon — wskazówka, nie pewnik\n"
-   "• Publiczność — głos; później mniej pewny\n\n"
-   "Rezygnacja zostawia ostatnią wygraną.\n"
-   "Błąd zrzuca do ostatniego progu (pytanie 5. lub 10.). "
-   "Pomyłka przed 5. = nic.\n\n"
-   "Stuknij kwotę, żeby otworzyć drabinkę.\n"
-   "Home zapisuje partię — możesz wrócić.\n\n"
-   "Przyciski: ◄ ► wybór  ·  OK zatwierdź  ·  Back rezygnacja  ·  Menu wyjście  ·  Home koniec",
-   "Beantworten Sie 15 immer schwerere Fragen.\n\n"
-   "A, B, C, D — wählen, dann bestätigen.\n\n"
+   "• Nota — a line of context; the answer is still yours to find\n"
+   "• Una — one wrong answer is struck\n"
+   "• Alia — this question is set aside; another of the same step appears\n\n"
+   "Ranks: Discipulus, Scholaris, Baccalaureus, Magister, Doctor.\n"
+   "Scholaris is kept after question 3. Magister is kept after question 9.\n"
+   "Leave to keep the rank you already hold.\n"
+   "A wrong answer returns you to the last conferred rank.\n\n"
+   "Tap the rank line to open the full roll.\n"
+   "Home saves the sitting — you can resume later.\n\n"
+   "Hardware: ◄ ► choose  ·  OK seal  ·  Back leave  ·  Menu hall  ·  Home exit",
+   "Odpowiedz na 12 coraz trudniejszych pytań.\n\n"
+   "A, B, C, D — wybierz, potem zapieczętuj.\n\n"
+   "Pomoce (każda raz):\n"
+   "• Nota — linijka kontekstu; odpowiedź nadal znajdujesz sam\n"
+   "• Una — skreśla jedną błędną odpowiedź\n"
+   "• Alia — to pytanie odchodzi; przychodzi inne z tego samego stopnia\n\n"
+   "Rangi: Discipulus, Scholaris, Baccalaureus, Magister, Doctor.\n"
+   "Scholaris zostaje po pytaniu 3. Magister — po pytaniu 9.\n"
+   "Odejście zostawia rangę, którą już masz.\n"
+   "Błąd cofa do ostatniej nadanej rangi.\n\n"
+   "Stuknij linię rangi, żeby otworzyć cały zwój.\n"
+   "Home zapisuje egzamin — możesz wrócić.\n\n"
+   "Przyciski: ◄ ► wybór  ·  OK pieczęć  ·  Back odejście  ·  Menu atrium  ·  Home koniec",
+   "Beantworten Sie 12 immer schwerere Fragen.\n\n"
+   "A, B, C, D — wählen, dann siegeln.\n\n"
    "Hilfen (jeweils einmal):\n"
-   "• 50:50 — zwei falsche fallen weg\n"
-   "• Telefon — ein Tipp, keine Garantie\n"
-   "• Publikum — eine Abstimmung; oben unsicherer\n\n"
-   "Aussteigen sichert den letzten Gewinn.\n"
-   "Falsch fällt auf die letzte Sicherheitsstufe (Frage 5 oder 10). "
-   "Daneben vor Frage 5 = nichts.\n\n"
-   "Tippen Sie auf den Betrag für die Leiter.\n"
-   "Home speichert den Lauf — Sie können fortsetzen.\n\n"
-   "Tasten: ◄ ► wählen  ·  OK bestätigen  ·  Zurück aussteigen  ·  Menü verlassen  ·  Home beenden"},
+   "• Nota — eine Zeile Kontext; die Antwort finden Sie selbst\n"
+   "• Una — eine falsche Antwort wird gestrichen\n"
+   "• Alia — diese Frage tritt zurück; eine andere derselben Stufe erscheint\n\n"
+   "Ränge: Discipulus, Scholaris, Baccalaureus, Magister, Doctor.\n"
+   "Scholaris bleibt nach Frage 3. Magister nach Frage 9.\n"
+   "Gehen behält den Rang, den Sie schon halten.\n"
+   "Eine falsche Antwort führt zum letzten verliehenen Rang zurück.\n\n"
+   "Tippen Sie auf die Rangzeile für die ganze Rolle.\n"
+   "Home speichert die Prüfung — Sie können fortsetzen.\n\n"
+   "Tasten: ◄ ► wählen  ·  OK siegeln  ·  Zurück gehen  ·  Menü Halle  ·  Home beenden"},
   {"English", "English", "English"},
   {"Polski", "Polski", "Polski"},
   {"Deutsch", "Deutsch", "Deutsch"},
-  {"New game", "Nowa gra", "Neues Spiel"},
-  {"Abandon the current game?",
-   "Porzucić bieżącą partię?",
-   "Aktuelles Spiel aufgeben?"},
-  {"Confirm", "Potwierdź", "Bestätigen"},
-  {"Leave this game? Progress is saved.",
-   "Wyjść z gry? Postęp zostanie zapisany.",
-   "Spiel verlassen? Der Stand wird gespeichert."},
-  {"Here we go", "Zaczynamy", "Los geht's"}
+  {"New sitting", "Nowe podejście", "Neue Prüfung"},
+  {"Set aside the current sitting?",
+   "Odłożyć bieżące podejście?",
+   "Die laufende Prüfung beiseitelegen?"},
+  {"Seal", "Pieczęć", "Siegeln"},
+  {"Leave this sitting? Progress is saved.",
+   "Opuścić to podejście? Postęp zostanie zapisany.",
+   "Diese Prüfung verlassen? Der Stand wird gespeichert."},
+  {"The examination begins", "Egzamin się zaczyna", "Die Prüfung beginnt"}
 };
 
 const char *tr(int lang, int id) {
@@ -133,10 +127,4 @@ const char *lang_name(int lang) {
   if (lang == LANG_PL) return "Polski";
   if (lang == LANG_DE) return "Deutsch";
   return "English";
-}
-
-const char *currency_suffix(int lang) {
-  if (lang == LANG_PL) return "zł";
-  if (lang == LANG_DE) return "€";
-  return "$";
 }

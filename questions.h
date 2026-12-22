@@ -1,17 +1,18 @@
-#ifndef QUIZ_LADDER_QUESTIONS_H
-#define QUIZ_LADDER_QUESTIONS_H
+#ifndef QUAESTIO_QUESTIONS_H
+#define QUAESTIO_QUESTIONS_H
 
 #define N_LANGS 3
 #define LANG_EN 0
 #define LANG_PL 1
 #define LANG_DE 2
 
-#define N_LEVELS 15
+#define N_LEVELS 12
 #define N_ANSWERS 4
 
 typedef struct {
   const char *text[N_LANGS];
   const char *ans[N_ANSWERS][N_LANGS];
+  const char *note[N_LANGS];
   int correct;
 } Question;
 

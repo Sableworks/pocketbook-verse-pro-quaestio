@@ -10,6 +10,7 @@ static const Question L0[] = {
       {"Madrid", "Madryt", "Madrid"},
       {"Seville", "Sewilla", "Sevilla"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -20,6 +21,7 @@ static const Question L0[] = {
       {"8", "8", "8"},
       {"12", "12", "12"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -30,6 +32,7 @@ static const Question L0[] = {
       {"Indian", "Indyjski", "Indischer Ozean"},
       {"Arctic", "Arktyczny", "Arktischer Ozean"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -40,6 +43,7 @@ static const Question L0[] = {
       {"Oy", "Oy", "Oy"},
       {"Om", "Om", "Om"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -50,6 +54,7 @@ static const Question L0[] = {
       {"Boxing", "Boks", "Boxen"},
       {"Hockey", "Hokej", "Hockey"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -60,6 +65,7 @@ static const Question L0[] = {
       {"Venus", "Wenus", "Venus"},
       {"Jupiter", "Jowisz", "Jupiter"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -70,6 +76,7 @@ static const Question L0[] = {
       {"Aesop", "Ezop", "Äsop"},
       {"Charles Perrault", "Charles Perrault", "Charles Perrault"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -80,6 +87,7 @@ static const Question L0[] = {
       {"Pound", "Funt", "Pfund"},
       {"Yen", "Jen", "Yen"}
     },
+    {"A country's money often keeps an older local name.", "Pieniądz kraju często zachowuje starszą, lokalną nazwę.", "Das Geld eines Landes behält oft einen älteren örtlichen Namen."},
     0
   },
   {
@@ -90,6 +98,7 @@ static const Question L0[] = {
       {"90", "90", "90"},
       {"100", "100", "100"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -100,6 +109,7 @@ static const Question L0[] = {
       {"Warta", "Warta", "Warthe"},
       {"Elbe", "Łaba", "Elbe"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -110,6 +120,7 @@ static const Question L0[] = {
       {"Sugar beet", "Burak cukrowy", "Zuckerrübe"},
       {"Molasses", "Melasa", "Melasse"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -120,6 +131,7 @@ static const Question L0[] = {
       {"Hamburg", "Hamburg", "Hamburg"},
       {"Cologne", "Kolonia", "Köln"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -130,6 +142,7 @@ static const Question L0[] = {
       {"7", "7", "7"},
       {"8", "8", "8"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -140,6 +153,7 @@ static const Question L0[] = {
       {"Autumn", "Jesień", "Herbst"},
       {"Monsoon", "Monsun", "Monsun"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -150,6 +164,7 @@ static const Question L0[] = {
       {"Europe", "Europa", "Europa"},
       {"Antarctica", "Antarktyda", "Antarktika"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -160,6 +175,7 @@ static const Question L0[] = {
       {"Flute", "Flet", "Flöte"},
       {"Harp", "Harfa", "Harfe"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -170,6 +186,7 @@ static const Question L0[] = {
       {"7", "7", "7"},
       {"11", "11", "11"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -180,6 +197,7 @@ static const Question L0[] = {
       {"Pink", "Różowy", "Rosa"},
       {"Brown", "Brązowy", "Braun"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -190,6 +208,7 @@ static const Question L0[] = {
       {"Bishop", "Goniec", "Läufer"},
       {"Pawn", "Pion", "Bauer"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -200,6 +219,7 @@ static const Question L0[] = {
       {"Belgium", "Belgia", "Belgien"},
       {"Switzerland", "Szwajcaria", "die Schweiz"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -210,6 +230,7 @@ static const Question L0[] = {
       {"Helium", "Helu", "Helium"},
       {"Argon", "Argonu", "Argon"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -220,6 +241,7 @@ static const Question L0[] = {
       {"Sparta", "Sparta", "Sparta"},
       {"Rome", "Rzym", "Rom"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -230,6 +252,7 @@ static const Question L0[] = {
       {"French", "Francuski", "Französisch"},
       {"Italian", "Włoski", "Italienisch"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -240,6 +263,7 @@ static const Question L0[] = {
       {"Poznań", "Poznań", "Posen"},
       {"Lublin", "Lublin", "Lublin"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -250,6 +274,7 @@ static const Question L0[] = {
       {"100", "100", "100"},
       {"90", "90", "90"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -260,6 +285,7 @@ static const Question L0[] = {
       {"Bach", "Bach", "Bach"},
       {"Chopin", "Chopin", "Chopin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -270,6 +296,7 @@ static const Question L0[] = {
       {"Innsbruck", "Innsbruck", "Innsbruck"},
       {"Graz", "Graz", "Graz"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -280,6 +307,7 @@ static const Question L0[] = {
       {"Tuna", "Tuńczyk", "Thunfisch"},
       {"Crocodile", "Krokodyl", "Krokodil"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
@@ -293,6 +321,7 @@ static const Question L1[] = {
       {"Marseille", "Marsylia", "Marseille"},
       {"Nice", "Nicea", "Nizza"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -303,6 +332,7 @@ static const Question L1[] = {
       {"100", "100", "100"},
       {"30", "30", "30"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -313,6 +343,7 @@ static const Question L1[] = {
       {"Indian", "Indyjski", "Indischer Ozean"},
       {"Arctic", "Arktyczny", "Arktischer Ozean"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -323,6 +354,7 @@ static const Question L1[] = {
       {"Neon", "Neon", "Neon"},
       {"Ozone only", "Tylko ozon", "Nur Ozon"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -333,6 +365,7 @@ static const Question L1[] = {
       {"Flute", "Flet", "Flöte"},
       {"Drum kit", "Perkusja", "Schlagzeug"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -343,6 +376,7 @@ static const Question L1[] = {
       {"India", "Indie", "Indien"},
       {"Greece", "Grecja", "Griechenland"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -353,6 +387,7 @@ static const Question L1[] = {
       {"NaCl", "NaCl", "NaCl"},
       {"O2", "O2", "O2"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -363,6 +398,7 @@ static const Question L1[] = {
       {"Golf", "Golf", "Golf"},
       {"Archery", "Łucznictwo", "Bogenschießen"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -373,6 +409,7 @@ static const Question L1[] = {
       {"Van Gogh", "Van Gogh", "Van Gogh"},
       {"Michelangelo", "Michał Anioł", "Michelangelo"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -383,6 +420,7 @@ static const Question L1[] = {
       {"Giraffe", "Żyrafa", "Giraffe"},
       {"Hippopotamus", "Hipopotam", "Nilpferd"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -393,6 +431,7 @@ static const Question L1[] = {
       {"Europe", "Europa", "Europa"},
       {"Asia", "Azja", "Asien"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -403,6 +442,7 @@ static const Question L1[] = {
       {"8", "8", "8"},
       {"7", "7", "7"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -413,6 +453,7 @@ static const Question L1[] = {
       {"50", "50", "50"},
       {"212", "212", "212"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -423,6 +464,7 @@ static const Question L1[] = {
       {"Dolphin", "Delfin", "Delfin"},
       {"Penguin", "Pingwin", "Pinguin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -433,6 +475,7 @@ static const Question L1[] = {
       {"King", "Król", "König"},
       {"Pawn", "Pion", "Bauer"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -443,6 +486,7 @@ static const Question L1[] = {
       {"Latin", "Łaciny", "Latein"},
       {"Dutch", "Niderlandzkiego", "Niederländisch"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -453,6 +497,7 @@ static const Question L1[] = {
       {"Mercury", "Merkury", "Merkur"},
       {"Saturn", "Saturn", "Saturn"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -463,6 +508,7 @@ static const Question L1[] = {
       {"Epic", "Epos", "Epos"},
       {"Limerick", "Limerick", "Limerick"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -473,6 +519,7 @@ static const Question L1[] = {
       {"Copper", "Miedź", "Kupfer"},
       {"Aluminium", "Aluminium", "Aluminium"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -483,6 +530,7 @@ static const Question L1[] = {
       {"Gdańsk", "Gdańsk", "Danzig"},
       {"Wrocław", "Wrocław", "Breslau"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -493,6 +541,7 @@ static const Question L1[] = {
       {"15", "15", "15"},
       {"7", "7", "7"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -503,6 +552,7 @@ static const Question L1[] = {
       {"Lung", "Płuco", "Lunge"},
       {"Kidney", "Nerka", "Niere"}
     },
+    {"Name the tissue by the substance it makes or the work it does.", "Nazwij tkankę po substancji, którą wytwarza, albo po pracy, którą wykonuje.", "Benennen Sie das Gewebe nach dem Stoff, den es bildet, oder nach seiner Arbeit."},
     0
   },
   {
@@ -513,6 +563,7 @@ static const Question L1[] = {
       {"China", "Chiny", "China"},
       {"United States", "Stany Zjednoczone", "USA"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -523,6 +574,7 @@ static const Question L1[] = {
       {"Pinocchio", "Pinokio", "Pinocchio"},
       {"Aladdin", "Aladyn", "Aladdin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -533,6 +585,7 @@ static const Question L1[] = {
       {"Blue", "Niebieskiego", "Blau"},
       {"White", "Białego", "Weiß"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -543,6 +596,7 @@ static const Question L1[] = {
       {"Zurich", "Zurych", "Zürich"},
       {"Prague", "Praga", "Prag"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -553,6 +607,7 @@ static const Question L1[] = {
       {"5", "5", "5"},
       {"8", "8", "8"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -563,6 +618,7 @@ static const Question L1[] = {
       {"Carbon dioxide", "Dwutlenek węgla", "Kohlenstoffdioxid"},
       {"Hydrogen", "Wodór", "Wasserstoff"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
@@ -576,6 +632,7 @@ static const Question L2[] = {
       {"Danube", "Dunaj", "Donau"},
       {"Rhine", "Ren", "Rhein"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -586,6 +643,7 @@ static const Question L2[] = {
       {"Jane Austen", "Jane Austen", "Jane Austen"},
       {"Mark Twain", "Mark Twain", "Mark Twain"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -596,6 +654,7 @@ static const Question L2[] = {
       {"Yuan", "Yuan", "Yuan"},
       {"Baht", "Baht", "Baht"}
     },
+    {"A country's money often keeps an older local name.", "Pieniądz kraju często zachowuje starszą, lokalną nazwę.", "Das Geld eines Landes behält oft einen älteren örtlichen Namen."},
     0
   },
   {
@@ -606,6 +665,7 @@ static const Question L2[] = {
       {"Humerus", "Kość ramienna", "Oberarmknochen"},
       {"Radius", "Kość promieniowa", "Speiche"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -616,6 +676,7 @@ static const Question L2[] = {
       {"Core Power Upload", "Core Power Upload", "Core Power Upload"},
       {"Central Print Unit", "Central Print Unit", "Central Print Unit"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -626,6 +687,7 @@ static const Question L2[] = {
       {"Kalahari", "Kalahari", "Kalahari"},
       {"Mojave", "Mojave", "Mojave"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -636,6 +698,7 @@ static const Question L2[] = {
       {"7", "7", "7"},
       {"18", "18", "18"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -646,6 +709,7 @@ static const Question L2[] = {
       {"Bach", "Bach", "Bach"},
       {"Chopin", "Chopin", "Chopin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -656,6 +720,7 @@ static const Question L2[] = {
       {"Bhutan", "Bhutanu", "Bhutan"},
       {"Pakistan", "Pakistanu", "Pakistan"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -666,6 +731,7 @@ static const Question L2[] = {
       {"A positive", "A Rh+", "A positiv"},
       {"B negative", "B Rh−", "B negativ"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -676,6 +742,7 @@ static const Question L2[] = {
       {"Melbourne", "Melbourne", "Melbourne"},
       {"Perth", "Perth", "Perth"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -686,6 +753,7 @@ static const Question L2[] = {
       {"Neutron", "Neutron", "Neutron"},
       {"Photon", "Foton", "Photon"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -696,6 +764,7 @@ static const Question L2[] = {
       {"Cricket", "Krykiet", "Cricket"},
       {"Rugby", "Rugby", "Rugby"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -706,6 +775,7 @@ static const Question L2[] = {
       {"Fe", "Fe", "Fe"},
       {"Go", "Go", "Go"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -716,6 +786,7 @@ static const Question L2[] = {
       {"Milan", "Mediolan", "Mailand"},
       {"Naples", "Neapol", "Neapel"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -726,6 +797,7 @@ static const Question L2[] = {
       {"3", "3", "3"},
       {"6", "6", "6"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -736,6 +808,7 @@ static const Question L2[] = {
       {"Frankenstein", "Frankenstein", "Frankenstein"},
       {"Jane Eyre", "Dziwne losy Jane Eyre", "Jane Eyre"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -746,6 +819,7 @@ static const Question L2[] = {
       {"3", "3", "3"},
       {"0", "0", "0"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -756,6 +830,7 @@ static const Question L2[] = {
       {"Black Sea", "Czarne", "Schwarzes Meer"},
       {"Caspian", "Kaspijskie", "Kaspisches Meer"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -766,6 +841,7 @@ static const Question L2[] = {
       {"Louis Pasteur", "Louis Pasteur", "Louis Pasteur"},
       {"Edward Jenner", "Edward Jenner", "Edward Jenner"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -776,6 +852,7 @@ static const Question L2[] = {
       {"Hamburg", "Hamburg", "Hamburg"},
       {"Frankfurt", "Frankfurt", "Frankfurt"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -786,6 +863,7 @@ static const Question L2[] = {
       {"Watt", "Wat", "Watt"},
       {"Ampere", "Amper", "Ampere"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -796,6 +874,7 @@ static const Question L2[] = {
       {"Earth", "Ziemia", "Erde"},
       {"Venus", "Wenus", "Venus"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -806,6 +885,7 @@ static const Question L2[] = {
       {"Hades", "Hades", "Hades"},
       {"Apollo", "Apollo", "Apollon"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -816,6 +896,7 @@ static const Question L2[] = {
       {"Vancouver", "Vancouver", "Vancouver"},
       {"Montreal", "Montreal", "Montreal"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -826,6 +907,7 @@ static const Question L2[] = {
       {"Vitamin A", "Witamina A", "Vitamin A"},
       {"Vitamin K", "Witamina K", "Vitamin K"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -836,6 +918,7 @@ static const Question L2[] = {
       {"180", "180", "180"},
       {"60", "60", "60"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -846,6 +929,7 @@ static const Question L2[] = {
       {"Galileo Galilei", "Galileusz", "Galileo Galilei"},
       {"Tycho Brahe", "Tycho Brahe", "Tycho Brahe"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
@@ -859,6 +943,7 @@ static const Question L3[] = {
       {"Naples", "Neapol", "Neapel"},
       {"Turin", "Turyn", "Turin"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -869,6 +954,7 @@ static const Question L3[] = {
       {"Neptune", "Neptun", "Neptun"},
       {"Uranus", "Uran", "Uranus"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -879,6 +965,7 @@ static const Question L3[] = {
       {"South Africa", "Południowa Afryka", "Südafrika"},
       {"Brazil", "Brazylia", "Brasilien"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -889,6 +976,7 @@ static const Question L3[] = {
       {"Dollar", "Dolar", "Dollar"},
       {"Franc", "Frank", "Franken"}
     },
+    {"A country's money often keeps an older local name.", "Pieniądz kraju często zachowuje starszą, lokalną nazwę.", "Das Geld eines Landes behält oft einen älteren örtlichen Namen."},
     0
   },
   {
@@ -899,6 +987,7 @@ static const Question L3[] = {
       {"6", "6", "6"},
       {"3", "3", "3"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -909,6 +998,7 @@ static const Question L3[] = {
       {"Seville", "Sewilla", "Sevilla"},
       {"Valencia", "Walencja", "Valencia"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -919,6 +1009,7 @@ static const Question L3[] = {
       {"Rembrandt", "Rembrandt", "Rembrandt"},
       {"Paul Cézanne", "Paul Cézanne", "Paul Cézanne"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -929,6 +1020,7 @@ static const Question L3[] = {
       {"Plums", "Śliwek", "Pflaumen"},
       {"Cherries", "Wiśni", "Kirschen"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -939,6 +1031,7 @@ static const Question L3[] = {
       {"Chile", "Chile", "Chile"},
       {"Bolivia", "Boliwia", "Bolivien"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -949,6 +1042,7 @@ static const Question L3[] = {
       {"24", "24", "24"},
       {"36", "36", "36"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -959,6 +1053,7 @@ static const Question L3[] = {
       {"Hamburg", "Hamburg", "Hamburg"},
       {"Munich", "Monachium", "München"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -969,6 +1064,7 @@ static const Question L3[] = {
       {"Greece", "Grecja", "Griechenland"},
       {"Spain", "Hiszpania", "Spanien"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -979,6 +1075,7 @@ static const Question L3[] = {
       {"Yangtze", "Jangcy", "Jangtse"},
       {"Mississippi", "Missisipi", "Mississippi"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -989,6 +1086,7 @@ static const Question L3[] = {
       {"Neptune", "Neptun", "Neptun"},
       {"Apollo", "Apollo", "Apollo"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -999,6 +1097,7 @@ static const Question L3[] = {
       {"364", "364", "364"},
       {"360", "360", "360"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -1009,6 +1108,7 @@ static const Question L3[] = {
       {"Slovakia", "Słowacja", "Slowakei"},
       {"Hungary", "Węgry", "Ungarn"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1019,6 +1119,7 @@ static const Question L3[] = {
       {"J.R.R. Tolkien", "J.R.R. Tolkien", "J.R.R. Tolkien"},
       {"Roald Dahl", "Roald Dahl", "Roald Dahl"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1029,6 +1130,7 @@ static const Question L3[] = {
       {"Gold", "Złotem", "Gold"},
       {"Bronze", "Brązem", "Bronze"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1039,6 +1141,7 @@ static const Question L3[] = {
       {"6", "6", "6"},
       {"8", "8", "8"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -1049,6 +1152,7 @@ static const Question L3[] = {
       {"Abraham Lincoln", "Abraham Lincoln", "Abraham Lincoln"},
       {"John Adams", "John Adams", "John Adams"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1059,6 +1163,7 @@ static const Question L3[] = {
       {"Ohio", "Ohio", "Ohio"},
       {"Florida", "Floryda", "Florida"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1069,6 +1174,7 @@ static const Question L3[] = {
       {"Belfast", "Belfast", "Belfast"},
       {"Galway", "Galway", "Galway"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1079,6 +1185,7 @@ static const Question L3[] = {
       {"Sophocles", "Sofokles", "Sophokles"},
       {"Ovid", "Owidiusz", "Ovid"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1089,6 +1196,7 @@ static const Question L3[] = {
       {"Bologna", "Bolonia", "Bologna"},
       {"Siena", "Siena", "Siena"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1099,6 +1207,7 @@ static const Question L3[] = {
       {"Mongolia", "Mongolia", "Mongolei"},
       {"Korea", "Korea", "Korea"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1109,6 +1218,7 @@ static const Question L3[] = {
       {"Franc", "Frank", "Franken"},
       {"Krone", "Korona", "Krone"}
     },
+    {"A country's money often keeps an older local name.", "Pieniądz kraju często zachowuje starszą, lokalną nazwę.", "Das Geld eines Landes behält oft einen älteren örtlichen Namen."},
     0
   },
   {
@@ -1119,6 +1229,7 @@ static const Question L3[] = {
       {"Helium", "Helu", "Helium"},
       {"Carbon dioxide", "Dwutlenku węgla", "Kohlenstoffdioxid"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
@@ -1132,6 +1243,7 @@ static const Question L4[] = {
       {"Sv", "Sv", "Sv"},
       {"Sr", "Sr", "Sr"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -1142,6 +1254,7 @@ static const Question L4[] = {
       {"Copenhagen", "Kopenhaga", "Kopenhagen"},
       {"Helsinki", "Helsinki", "Helsinki"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1152,6 +1265,7 @@ static const Question L4[] = {
       {"Spleen", "Śledziona", "Milz"},
       {"Stomach", "Żołądek", "Magen"}
     },
+    {"Name the tissue by the substance it makes or the work it does.", "Nazwij tkankę po substancji, którą wytwarza, albo po pracy, którą wykonuje.", "Benennen Sie das Gewebe nach dem Stoff, den es bildet, oder nach seiner Arbeit."},
     0
   },
   {
@@ -1162,6 +1276,7 @@ static const Question L4[] = {
       {"1918", "1918", "1918"},
       {"1948", "1948", "1948"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -1172,6 +1287,7 @@ static const Question L4[] = {
       {"Richard Wagner", "Richard Wagner", "Richard Wagner"},
       {"Franz Schubert", "Franz Schubert", "Franz Schubert"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1182,6 +1298,7 @@ static const Question L4[] = {
       {"Rhine", "Ren", "Rhein"},
       {"Dnieper", "Dniepr", "Dnepr"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -1192,6 +1309,7 @@ static const Question L4[] = {
       {"Bernini", "Bernini", "Bernini"},
       {"Rodin", "Rodin", "Rodin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1202,6 +1320,7 @@ static const Question L4[] = {
       {"Madrid", "Madryt", "Madrid"},
       {"Coimbra", "Coimbra", "Coimbra"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1212,6 +1331,7 @@ static const Question L4[] = {
       {"Lithium", "Lit", "Lithium"},
       {"Oxygen", "Tlen", "Sauerstoff"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -1222,6 +1342,7 @@ static const Question L4[] = {
       {"Nikola Tesla", "Nikola Tesla", "Nikola Tesla"},
       {"Guglielmo Marconi", "Guglielmo Marconi", "Guglielmo Marconi"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1232,6 +1353,7 @@ static const Question L4[] = {
       {"Lublin", "Lublin", "Lublin"},
       {"Gdańsk", "Gdańsk", "Danzig"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1242,6 +1364,7 @@ static const Question L4[] = {
       {"French", "Francuski", "Französisch"},
       {"Italian", "Włoski", "Italienisch"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1252,6 +1375,7 @@ static const Question L4[] = {
       {"5", "5", "5"},
       {"8", "8", "8"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -1262,6 +1386,7 @@ static const Question L4[] = {
       {"Earth", "Ziemia", "Erde"},
       {"Mars", "Mars", "Mars"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -1272,6 +1397,7 @@ static const Question L4[] = {
       {"George Eliot", "George Eliot", "George Eliot"},
       {"Emily Brontë", "Emily Brontë", "Emily Brontë"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1282,6 +1408,7 @@ static const Question L4[] = {
       {"Topaz", "Topaz", "Topas"},
       {"Corundum", "Korund", "Korund"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1292,6 +1419,7 @@ static const Question L4[] = {
       {"Innsbruck", "Innsbruck", "Innsbruck"},
       {"Graz", "Graz", "Graz"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1302,6 +1430,7 @@ static const Question L4[] = {
       {"Irish Sea", "Morze Irlandzkie", "Irische See"},
       {"Celtic Sea", "Morze Celtyckie", "Keltische See"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1312,6 +1441,7 @@ static const Question L4[] = {
       {"Watt", "Wat", "Watt"},
       {"Pascal", "Paskal", "Pascal"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1322,6 +1452,7 @@ static const Question L4[] = {
       {"Iran", "Iran", "Iran"},
       {"Turkey", "Turcja", "Türkei"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1332,6 +1463,7 @@ static const Question L4[] = {
       {"Stanley Kubrick", "Stanley Kubrick", "Stanley Kubrick"},
       {"Billy Wilder", "Billy Wilder", "Billy Wilder"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1342,6 +1474,7 @@ static const Question L4[] = {
       {"Nitrogen", "Azotem", "Stickstoff"},
       {"Argon", "Argonem", "Argon"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1352,6 +1485,7 @@ static const Question L4[] = {
       {"Sparta", "Sparta", "Sparta"},
       {"Rhodes", "Rodos", "Rhodos"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1362,6 +1496,7 @@ static const Question L4[] = {
       {"Georg Friedrich Händel", "Georg Friedrich Händel", "Georg Friedrich Händel"},
       {"Franz Liszt", "Franz Liszt", "Franz Liszt"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1372,6 +1507,7 @@ static const Question L4[] = {
       {"Respiration", "Oddychaniem", "Atmung"},
       {"Transpiration", "Transpiracją", "Transpiration"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1382,6 +1518,7 @@ static const Question L4[] = {
       {"Aberdeen", "Aberdeen", "Aberdeen"},
       {"Inverness", "Inverness", "Inverness"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1392,11 +1529,9 @@ static const Question L4[] = {
       {"Alfred Wallace", "Alfred Wallace", "Alfred Wallace"},
       {"Thomas Huxley", "Thomas Huxley", "Thomas Huxley"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
-};
-
-static const Question L5[] = {
   {
     {"Which scientist born in Warsaw won Nobel Prizes in two different sciences?", "Która uczona urodzona w Warszawie zdobyła Nobla w dwóch dziedzinach?", "Welche in Warschau geborene Wissenschaftlerin gewann Nobelpreise in zwei Fächern?"},
     {
@@ -1405,6 +1540,7 @@ static const Question L5[] = {
       {"Niels Bohr", "Niels Bohr", "Niels Bohr"},
       {"Max Planck", "Max Planck", "Max Planck"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -1415,6 +1551,7 @@ static const Question L5[] = {
       {"Belgrade", "Belgrad", "Belgrad"},
       {"Bratislava", "Bratysława", "Bratislava"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1425,6 +1562,7 @@ static const Question L5[] = {
       {"Heinrich Heine", "Heinrich Heine", "Heinrich Heine"},
       {"Gotthold Lessing", "Gotthold Lessing", "Gotthold Lessing"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1435,6 +1573,7 @@ static const Question L5[] = {
       {"NaOH", "NaOH", "NaOH"},
       {"CaCO3", "CaCO3", "CaCO3"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1445,6 +1584,7 @@ static const Question L5[] = {
       {"Gibraltar", "Gibraltar", "Gibraltar"},
       {"Hormuz", "Ormuz", "Hormus"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1455,6 +1595,7 @@ static const Question L5[] = {
       {"Henri Matisse", "Henri Matisse", "Henri Matisse"},
       {"Georges Braque", "Georges Braque", "Georges Braque"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1465,6 +1606,7 @@ static const Question L5[] = {
       {"1991", "1991", "1991"},
       {"1979", "1979", "1979"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -1475,6 +1617,7 @@ static const Question L5[] = {
       {"Callisto", "Kallisto", "Kallisto"},
       {"Triton", "Tryton", "Triton"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1485,6 +1628,7 @@ static const Question L5[] = {
       {"Anton Chekhov", "Anton Czechow", "Anton Tschechow"},
       {"Ivan Turgenev", "Iwan Turgieniew", "Iwan Turgenew"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1495,6 +1639,7 @@ static const Question L5[] = {
       {"Moselle", "Mozela", "Mosel"},
       {"Main", "Men", "Main"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -1505,6 +1650,7 @@ static const Question L5[] = {
       {"Dual nucleotide agent", "Podwójny nośnik azotu", "Doppeltes Nukleotidagens"},
       {"Direct nitrogen acid", "Bezpośredni kwas azotowy", "Direkte Stickstoffsäure"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1515,6 +1661,7 @@ static const Question L5[] = {
       {"Stockholm", "Sztokholm", "Stockholm"},
       {"Turku", "Turku", "Turku"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1525,6 +1672,7 @@ static const Question L5[] = {
       {"Henri Becquerel", "Henri Becquerel", "Henri Becquerel"},
       {"Max von Laue", "Max von Laue", "Max von Laue"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1535,6 +1683,7 @@ static const Question L5[] = {
       {"Atlas", "Atlas", "Atlas"},
       {"Drakensberg", "Drakensberge", "Drakensberge"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1545,6 +1694,7 @@ static const Question L5[] = {
       {"Krone", "Korona", "Krone"},
       {"Schilling", "Szyling", "Schilling"}
     },
+    {"A country's money often keeps an older local name.", "Pieniądz kraju często zachowuje starszą, lokalną nazwę.", "Das Geld eines Landes behält oft einen älteren örtlichen Namen."},
     0
   },
   {
@@ -1555,6 +1705,7 @@ static const Question L5[] = {
       {"Sergei Prokofiev", "Siergiej Prokofiew", "Sergei Prokofjew"},
       {"Modest Mussorgsky", "Modest Musorgski", "Modest Mussorgski"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1565,6 +1716,7 @@ static const Question L5[] = {
       {"Perseus", "Perseusz", "Perseus"},
       {"Orpheus", "Orfeusz", "Orpheus"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1575,6 +1727,7 @@ static const Question L5[] = {
       {"Ribosome", "Rybosom", "Ribosom"},
       {"Golgi apparatus", "Aparat Golgiego", "Golgi-Apparat"}
     },
+    {"Name the tissue by the substance it makes or the work it does.", "Nazwij tkankę po substancji, którą wytwarza, albo po pracy, którą wykonuje.", "Benennen Sie das Gewebe nach dem Stoff, den es bildet, oder nach seiner Arbeit."},
     0
   },
   {
@@ -1585,6 +1738,7 @@ static const Question L5[] = {
       {"Stavanger", "Stavanger", "Stavanger"},
       {"Trondheim", "Trondheim", "Trondheim"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1595,6 +1749,7 @@ static const Question L5[] = {
       {"Boccaccio", "Boccaccio", "Boccaccio"},
       {"Ariosto", "Ariosto", "Ariosto"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1605,6 +1760,7 @@ static const Question L5[] = {
       {"14", "14", "14"},
       {"1", "1", "1"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1615,6 +1771,7 @@ static const Question L5[] = {
       {"Yuri Gagarin", "Jurij Gagarin", "Juri Gagarin"},
       {"John Glenn", "John Glenn", "John Glenn"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1625,6 +1782,7 @@ static const Question L5[] = {
       {"Bruges", "Brugia", "Brügge"},
       {"Ghent", "Gandawa", "Gent"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1635,6 +1793,7 @@ static const Question L5[] = {
       {"Frank Capra", "Frank Capra", "Frank Capra"},
       {"Howard Hawks", "Howard Hawks", "Howard Hawks"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1645,6 +1804,7 @@ static const Question L5[] = {
       {"48", "48", "48"},
       {"32", "32", "32"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -1655,6 +1815,7 @@ static const Question L5[] = {
       {"Austria", "W Austrii", "Österreich"},
       {"Germany", "W Niemczech", "Deutschland"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1665,6 +1826,7 @@ static const Question L5[] = {
       {"Camden", "Camden", "Camden"},
       {"Chelsea", "Chelsea", "Chelsea"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1675,6 +1837,7 @@ static const Question L5[] = {
       {"1989", "1989", "1989"},
       {"1970", "1970", "1970"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -1685,6 +1848,7 @@ static const Question L5[] = {
       {"Hesse", "Hesji", "Hessen"},
       {"Brandenburg", "Brandenburgii", "Brandenburg"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1695,11 +1859,12 @@ static const Question L5[] = {
       {"rosół", "rosół", "Rosół"},
       {"krupnik", "krupnik", "Krupnik"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
 
-static const Question L6[] = {
+static const Question L5[] = {
   {
     {"Who wrote The Metamorphosis, about Gregor Samsa?", "Kto napisał 'Przemianę', opowieść o Gregorze Samsie?", "Wer schrieb 'Die Verwandlung' über Gregor Samsa?"},
     {
@@ -1708,6 +1873,7 @@ static const Question L6[] = {
       {"Hermann Hesse", "Hermann Hesse", "Hermann Hesse"},
       {"Stefan Zweig", "Stefan Zweig", "Stefan Zweig"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1718,6 +1884,7 @@ static const Question L6[] = {
       {"Sofia", "Sofia", "Sofia"},
       {"Belgrade", "Belgrad", "Belgrad"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1728,6 +1895,7 @@ static const Question L6[] = {
       {"1415", "1415", "1415"},
       {"1525", "1525", "1525"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -1738,6 +1906,7 @@ static const Question L6[] = {
       {"Watt", "Wat", "Watt"},
       {"Volt", "Wolt", "Volt"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1748,6 +1917,7 @@ static const Question L6[] = {
       {"Rubens", "Rubens", "Rubens"},
       {"Van Dyck", "Van Dyck", "Van Dyck"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1758,6 +1928,7 @@ static const Question L6[] = {
       {"Phosphorus", "Fosfor", "Phosphor"},
       {"Platinum", "Platyna", "Platin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1768,6 +1939,7 @@ static const Question L6[] = {
       {"Odesa", "Odessa", "Odessa"},
       {"Kharkiv", "Charków", "Charkiw"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1778,6 +1950,7 @@ static const Question L6[] = {
       {"Giuseppe Verdi", "Giuseppe Verdi", "Giuseppe Verdi"},
       {"Charles Gounod", "Charles Gounod", "Charles Gounod"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1788,6 +1961,7 @@ static const Question L6[] = {
       {"1939", "1939", "1939"},
       {"1905", "1905", "1905"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -1798,6 +1972,7 @@ static const Question L6[] = {
       {"Cyprus", "Cypr", "Zypern"},
       {"Crete", "Kreta", "Kreta"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1808,6 +1983,7 @@ static const Question L6[] = {
       {"Nikolai Gogol", "Nikołaj Gogol", "Nikolai Gogol"},
       {"Ivan Goncharov", "Iwan Gonczarow", "Iwan Gontscharow"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1818,6 +1994,7 @@ static const Question L6[] = {
       {"Adrenal", "Nadnercze", "Nebenniere"},
       {"Pineal", "Szyszynka", "Zirbeldrüse"}
     },
+    {"Name the tissue by the substance it makes or the work it does.", "Nazwij tkankę po substancji, którą wytwarza, albo po pracy, którą wykonuje.", "Benennen Sie das Gewebe nach dem Stoff, den es bildet, oder nach seiner Arbeit."},
     0
   },
   {
@@ -1828,6 +2005,7 @@ static const Question L6[] = {
       {"Aldus Manutius", "Aldus Manutius", "Aldus Manutius"},
       {"Benjamin Franklin", "Benjamin Franklin", "Benjamin Franklin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1838,6 +2016,7 @@ static const Question L6[] = {
       {"Odense", "Odense", "Odense"},
       {"Aalborg", "Aalborg", "Aalborg"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1848,6 +2027,7 @@ static const Question L6[] = {
       {"Antonio Vivaldi", "Antonio Vivaldi", "Antonio Vivaldi"},
       {"Joseph Haydn", "Joseph Haydn", "Joseph Haydn"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1858,6 +2038,7 @@ static const Question L6[] = {
       {"Svetlana Savitskaya", "Swietłana Sawicka", "Swetlana Sawizkaja"},
       {"Mae Jemison", "Mae Jemison", "Mae Jemison"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1868,6 +2049,7 @@ static const Question L6[] = {
       {"Carpathians", "W Karpatach", "Karpaten"},
       {"Apennines", "W Apeninach", "Apenninen"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1878,6 +2060,7 @@ static const Question L6[] = {
       {"In", "In", "In"},
       {"Fr", "Fr", "Fr"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -1888,6 +2071,7 @@ static const Question L6[] = {
       {"Victor Hugo", "Victor Hugo", "Victor Hugo"},
       {"Albert Camus", "Albert Camus", "Albert Camus"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1898,6 +2082,7 @@ static const Question L6[] = {
       {"Leipzig", "W Lipsku", "Leipzig"},
       {"Dresden", "W Dreźnie", "Dresden"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1908,6 +2093,7 @@ static const Question L6[] = {
       {"Lake Malawi", "Malawi", "Malawisee"},
       {"Lake Chad", "Czad", "Tschadsee"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1918,6 +2104,7 @@ static const Question L6[] = {
       {"Galileo Galilei", "Galileusz", "Galileo Galilei"},
       {"Tycho Brahe", "Tycho Brahe", "Tycho Brahe"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1928,6 +2115,7 @@ static const Question L6[] = {
       {"Wrocław", "We Wrocławiu", "Breslau"},
       {"Katowice", "W Katowicach", "Kattowitz"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1938,6 +2126,7 @@ static const Question L6[] = {
       {"Brno", "Brno", "Brünn"},
       {"Ljubljana", "Lublana", "Ljubljana"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -1948,6 +2137,7 @@ static const Question L6[] = {
       {"Pierre-Auguste Renoir", "Pierre-Auguste Renoir", "Pierre-Auguste Renoir"},
       {"Édouard Manet", "Édouard Manet", "Édouard Manet"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1958,6 +2148,7 @@ static const Question L6[] = {
       {"Photon", "Foton", "Photon"},
       {"Positron", "Pozyton", "Positron"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -1968,11 +2159,12 @@ static const Question L6[] = {
       {"Ernst Lubitsch", "Ernst Lubitsch", "Ernst Lubitsch"},
       {"G.W. Pabst", "G.W. Pabst", "G.W. Pabst"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
 
-static const Question L7[] = {
+static const Question L6[] = {
   {
     {"Who wrote Madame Bovary?", "Kto napisał 'Panią Bovary'?", "Wer schrieb 'Madame Bovary'?"},
     {
@@ -1981,6 +2173,7 @@ static const Question L7[] = {
       {"Honoré de Balzac", "Honoré de Balzac", "Honoré de Balzac"},
       {"Stendhal", "Stendhal", "Stendhal"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -1991,6 +2184,7 @@ static const Question L7[] = {
       {"Dubrovnik", "Dubrownik", "Dubrovnik"},
       {"Ljubljana", "Lublana", "Ljubljana"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2001,6 +2195,7 @@ static const Question L7[] = {
       {"Friedrich Nietzsche", "Friedrich Nietzsche", "Friedrich Nietzsche"},
       {"Arthur Schopenhauer", "Arthur Schopenhauer", "Arthur Schopenhauer"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2011,6 +2206,7 @@ static const Question L7[] = {
       {"Fullerene", "Fulleren", "Fulleren"},
       {"Charcoal", "Węgiel drzewny", "Holzkohle"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2021,6 +2217,7 @@ static const Question L7[] = {
       {"Trent", "Trent", "Trent"},
       {"Clyde", "Clyde", "Clyde"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -2031,6 +2228,7 @@ static const Question L7[] = {
       {"Gaetano Donizetti", "Gaetano Donizetti", "Gaetano Donizetti"},
       {"Vincenzo Bellini", "Vincenzo Bellini", "Vincenzo Bellini"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2041,6 +2239,7 @@ static const Question L7[] = {
       {"Bulgaria", "W Bułgarii", "Bulgarien"},
       {"Serbia", "W Serbii", "Serbien"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2051,6 +2250,7 @@ static const Question L7[] = {
       {"Max Ernst", "Max Ernst", "Max Ernst"},
       {"Joan Miró", "Joan Miró", "Joan Miró"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2061,6 +2261,7 @@ static const Question L7[] = {
       {"Kidney", "Nerka", "Niere"},
       {"Gall bladder", "Pęcherzyk żółciowy", "Gallenblase"}
     },
+    {"Name the tissue by the substance it makes or the work it does.", "Nazwij tkankę po substancji, którą wytwarza, albo po pracy, którą wykonuje.", "Benennen Sie das Gewebe nach dem Stoff, den es bildet, oder nach seiner Arbeit."},
     0
   },
   {
@@ -2071,6 +2272,7 @@ static const Question L7[] = {
       {"Varna", "Warna", "Warna"},
       {"Bucharest", "Bukareszt", "Bukarest"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2081,6 +2283,7 @@ static const Question L7[] = {
       {"Clement Attlee", "Clement Attlee", "Clement Attlee"},
       {"Anthony Eden", "Anthony Eden", "Anthony Eden"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2091,6 +2294,7 @@ static const Question L7[] = {
       {"Callisto", "Kallisto", "Kallisto"},
       {"Io", "Io", "Io"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2101,6 +2305,7 @@ static const Question L7[] = {
       {"Gustave Flaubert", "Gustave Flaubert", "Gustave Flaubert"},
       {"Émile Zola", "Émile Zola", "Émile Zola"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2111,6 +2316,7 @@ static const Question L7[] = {
       {"Ohm", "Om", "Ohm"},
       {"Watt", "Wat", "Watt"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2121,6 +2327,7 @@ static const Question L7[] = {
       {"Syria", "W Syrii", "Syrien"},
       {"Lebanon", "W Libanie", "Libanon"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2131,6 +2338,7 @@ static const Question L7[] = {
       {"Titian", "Tycjan", "Tizian"},
       {"Caravaggio", "Caravaggio", "Caravaggio"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2141,6 +2349,7 @@ static const Question L7[] = {
       {"Turkish", "Turecki", "Türkisch"},
       {"Kurdish", "Kurdyjski", "Kurdisch"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2151,6 +2360,7 @@ static const Question L7[] = {
       {"Bannockburn", "Bannockburn", "Bannockburn"},
       {"Bosworth", "Bosworth", "Bosworth"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -2161,6 +2371,7 @@ static const Question L7[] = {
       {"Po", "Po", "Po"},
       {"Pt", "Pt", "Pt"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -2171,6 +2382,7 @@ static const Question L7[] = {
       {"Mario Vargas Llosa", "Mario Vargas Llosa", "Mario Vargas Llosa"},
       {"Pablo Neruda", "Pablo Neruda", "Pablo Neruda"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2181,6 +2393,7 @@ static const Question L7[] = {
       {"Democratic Republic of the Congo", "Demokratyczna Republika Konga", "Demokratische Republik Kongo"},
       {"Libya", "Libia", "Libyen"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2191,6 +2404,7 @@ static const Question L7[] = {
       {"Erik Satie", "Erik Satie", "Erik Satie"},
       {"Camille Saint-Saëns", "Camille Saint-Saëns", "Camille Saint-Saëns"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2201,6 +2415,7 @@ static const Question L7[] = {
       {"Odysseus", "Odyseusz", "Odysseus"},
       {"Jason", "Jazon", "Jason"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2211,6 +2426,7 @@ static const Question L7[] = {
       {"Riga", "Ryga", "Riga"},
       {"Tallinn", "Tallinn", "Tallinn"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2221,6 +2437,7 @@ static const Question L7[] = {
       {"Max Planck", "Max Planck", "Max Planck"},
       {"Erwin Schrödinger", "Erwin Schrödinger", "Erwin Schrödinger"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2231,6 +2448,7 @@ static const Question L7[] = {
       {"Java Trench", "Rów Jawajski", "Javagraben"},
       {"Tonga Trench", "Rów Tonga", "Tongagraben"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -2241,6 +2459,7 @@ static const Question L7[] = {
       {"The Maltese Falcon", "Sokół maltański", "Die Spur des Falken"},
       {"Breakfast at Tiffany's", "Śniadanie u Tiffany'ego", "Frühstück bei Tiffany"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2251,6 +2470,7 @@ static const Question L7[] = {
       {"Tadeusz Mazowiecki", "Tadeusz Mazowiecki", "Tadeusz Mazowiecki"},
       {"Wojciech Jaruzelski", "Wojciech Jaruzelski", "Wojciech Jaruzelski"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2261,6 +2481,7 @@ static const Question L7[] = {
       {"Frankfurt", "Frankfurt", "Frankfurt"},
       {"Nuremberg", "Norymberga", "Nürnberg"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2271,11 +2492,12 @@ static const Question L7[] = {
       {"Strasbourg", "Strasburg", "Straßburg"},
       {"Berlin", "Berlin", "Berlin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
 
-static const Question L8[] = {
+static const Question L7[] = {
   {
     {"Who wrote The Magic Mountain?", "Kto napisał 'Czarodziejską górę'?", "Wer schrieb 'Der Zauberberg'?"},
     {
@@ -2284,6 +2506,7 @@ static const Question L8[] = {
       {"Hermann Hesse", "Hermann Hesse", "Hermann Hesse"},
       {"Robert Musil", "Robert Musil", "Robert Musil"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2294,6 +2517,7 @@ static const Question L8[] = {
       {"Vilnius", "Wilno", "Wilna"},
       {"Helsinki", "Helsinki", "Helsinki"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2304,6 +2528,7 @@ static const Question L8[] = {
       {"Karol Szymanowski", "Karol Szymanowski", "Karol Szymanowski"},
       {"Ignacy Jan Paderewski", "Ignacy Jan Paderewski", "Ignacy Jan Paderewski"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2314,6 +2539,7 @@ static const Question L8[] = {
       {"Tg", "Tg", "Tg"},
       {"Tn", "Tn", "Tn"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -2324,6 +2550,7 @@ static const Question L8[] = {
       {"El Greco", "El Greco", "El Greco"},
       {"Bartolomé Murillo", "Bartolomé Murillo", "Bartolomé Murillo"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2334,6 +2561,7 @@ static const Question L8[] = {
       {"1815", "1815", "1815"},
       {"1848", "1848", "1848"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -2344,6 +2572,7 @@ static const Question L8[] = {
       {"Oberon", "Oberon", "Oberon"},
       {"Miranda", "Miranda", "Miranda"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2354,6 +2583,7 @@ static const Question L8[] = {
       {"Nikolai Gogol", "Nikołaj Gogol", "Nikolai Gogol"},
       {"Ivan Turgenev", "Iwan Turgieniew", "Iwan Turgenew"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2364,6 +2594,7 @@ static const Question L8[] = {
       {"Kiel Canal", "Kanał Kiloński", "Nord-Ostsee-Kanal"},
       {"Corinth Canal", "Kanał Koryncki", "Kanal von Korinth"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2374,6 +2605,7 @@ static const Question L8[] = {
       {"Edward Jenner", "Edward Jenner", "Edward Jenner"},
       {"Ignaz Semmelweis", "Ignaz Semmelweis", "Ignaz Semmelweis"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2384,6 +2616,7 @@ static const Question L8[] = {
       {"Oslo", "Oslo", "Oslo"},
       {"Tórshavn", "Tórshavn", "Tórshavn"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2394,6 +2627,7 @@ static const Question L8[] = {
       {"Carl Maria von Weber", "Carl Maria von Weber", "Carl Maria von Weber"},
       {"Giacomo Meyerbeer", "Giacomo Meyerbeer", "Giacomo Meyerbeer"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2404,6 +2638,7 @@ static const Question L8[] = {
       {"Iron", "Żelazo", "Eisen"},
       {"Calcium", "Wapń", "Calcium"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2414,6 +2649,7 @@ static const Question L8[] = {
       {"W.B. Yeats", "W.B. Yeats", "W.B. Yeats"},
       {"Samuel Beckett", "Samuel Beckett", "Samuel Beckett"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2424,6 +2660,7 @@ static const Question L8[] = {
       {"Venice", "W Wenecji", "Venedig"},
       {"Milan", "W Mediolanie", "Mailand"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2434,6 +2671,7 @@ static const Question L8[] = {
       {"Tesla", "Tesla", "Tesla"},
       {"Becquerel", "Bekerel", "Becquerel"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2444,6 +2682,7 @@ static const Question L8[] = {
       {"Constantine", "Konstantyna", "Konstantin"},
       {"Frederick Barbarossa", "Fryderyka Barbarossę", "Friedrich Barbarossa"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2454,6 +2693,7 @@ static const Question L8[] = {
       {"Elbe", "Łabą", "Elbe"},
       {"Danube", "Dunajem", "Donau"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -2464,6 +2704,7 @@ static const Question L8[] = {
       {"Dziga Vertov", "Dziga Wiertow", "Dsiga Wertow"},
       {"Vsevolod Pudovkin", "Wsiewołod Pudowkin", "Wsewolod Pudowkin"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -2474,6 +2715,7 @@ static const Question L8[] = {
       {"Antoine Lavoisier", "Antoine Lavoisier", "Antoine Lavoisier"},
       {"Jöns Berzelius", "Jöns Berzelius", "Jöns Berzelius"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2484,6 +2726,7 @@ static const Question L8[] = {
       {"Zagreb", "Zagrzeb", "Zagreb"},
       {"Sarajevo", "Sarajewo", "Sarajevo"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2494,6 +2737,7 @@ static const Question L8[] = {
       {"Jan van Eyck", "Jan van Eyck", "Jan van Eyck"},
       {"Albrecht Dürer", "Albrecht Dürer", "Albrecht Dürer"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2504,6 +2748,7 @@ static const Question L8[] = {
       {"J.J. Thomson", "J.J. Thomson", "J.J. Thomson"},
       {"Niels Bohr", "Niels Bohr", "Niels Bohr"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2514,6 +2759,7 @@ static const Question L8[] = {
       {"Petrarch", "Petrarka", "Petrarca"},
       {"Niccolò Machiavelli", "Niccolò Machiavelli", "Niccolò Machiavelli"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2524,6 +2770,7 @@ static const Question L8[] = {
       {"Ralph Vaughan Williams", "Ralph Vaughan Williams", "Ralph Vaughan Williams"},
       {"Benjamin Britten", "Benjamin Britten", "Benjamin Britten"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2534,6 +2781,7 @@ static const Question L8[] = {
       {"Algeria", "W Algierii", "Algerien"},
       {"Morocco", "W Maroku", "Marokko"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2544,11 +2792,12 @@ static const Question L8[] = {
       {"Ocean depth", "Głębokość oceanu", "Meerestiefe"},
       {"Air pressure", "Ciśnienie powietrza", "Luftdruck"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
 
-static const Question L9[] = {
+static const Question L8[] = {
   {
     {"Who wrote The Tin Drum?", "Kto napisał 'Blaszany bębenek'?", "Wer schrieb 'Die Blechtrommel'?"},
     {
@@ -2557,6 +2806,7 @@ static const Question L9[] = {
       {"Bertolt Brecht", "Bertolt Brecht", "Bertolt Brecht"},
       {"Thomas Mann", "Thomas Mann", "Thomas Mann"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2567,6 +2817,7 @@ static const Question L9[] = {
       {"Odessa", "Odessa", "Odessa"},
       {"Bucharest", "Bukareszt", "Bukarest"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2577,6 +2828,7 @@ static const Question L9[] = {
       {"Katowice", "Przy Katowicach", "Kattowitz"},
       {"Lublin", "Przy Lublinie", "Lublin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2587,6 +2839,7 @@ static const Question L9[] = {
       {"Le", "Le", "Le"},
       {"Pl", "Pl", "Pl"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -2597,6 +2850,7 @@ static const Question L9[] = {
       {"Rogier van der Weyden", "Rogier van der Weyden", "Rogier van der Weyden"},
       {"Albrecht Dürer", "Albrecht Dürer", "Albrecht Dürer"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2607,6 +2861,7 @@ static const Question L9[] = {
       {"1314", "1314", "1314"},
       {"1485", "1485", "1485"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -2617,6 +2872,7 @@ static const Question L9[] = {
       {"Hydra", "Hydra", "Hydra"},
       {"Styx", "Styx", "Styx"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2627,6 +2883,7 @@ static const Question L9[] = {
       {"Anton Chekhov", "Anton Czechow", "Anton Tschechow"},
       {"Maxim Gorky", "Maksim Gorki", "Maxim Gorki"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2637,6 +2894,7 @@ static const Question L9[] = {
       {"Cologne", "W Kolonii", "Köln"},
       {"Aachen", "W Akwizgranie", "Aachen"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2647,6 +2905,7 @@ static const Question L9[] = {
       {"James Chadwick", "James Chadwick", "James Chadwick"},
       {"Robert Millikan", "Robert Millikan", "Robert Millikan"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2657,6 +2916,7 @@ static const Question L9[] = {
       {"Vilnius", "Wilno", "Wilna"},
       {"Liepāja", "Lipawa", "Libau"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2667,6 +2927,7 @@ static const Question L9[] = {
       {"Alban Berg", "Alban Berg", "Alban Berg"},
       {"Arnold Schoenberg", "Arnold Schönberg", "Arnold Schönberg"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2677,6 +2938,7 @@ static const Question L9[] = {
       {"Vitamin B12", "Witaminy B12", "Vitamin B12"},
       {"Vitamin D", "Witaminy D", "Vitamin D"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2687,6 +2949,7 @@ static const Question L9[] = {
       {"Akira Kurosawa", "Akira Kurosawa", "Akira Kurosawa"},
       {"Michelangelo Antonioni", "Michelangelo Antonioni", "Michelangelo Antonioni"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2697,6 +2960,7 @@ static const Question L9[] = {
       {"Newton", "Niuton", "Newton"},
       {"Joule", "Dżul", "Joule"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2707,6 +2971,7 @@ static const Question L9[] = {
       {"Peter the Great", "Piotr Wielki", "Peter der Große"},
       {"Ivan the Terrible", "Iwan Groźny", "Iwan der Schreckliche"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2717,6 +2982,7 @@ static const Question L9[] = {
       {"Leipzig", "Lipsk", "Leipzig"},
       {"Trafalgar", "Trafalgar", "Trafalgar"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -2727,6 +2993,7 @@ static const Question L9[] = {
       {"Borneo", "Borneo", "Borneo"},
       {"Madagascar", "Madagaskar", "Madagaskar"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2737,6 +3004,7 @@ static const Question L9[] = {
       {"Max Born", "Max Born", "Max Born"},
       {"Wolfgang Pauli", "Wolfgang Pauli", "Wolfgang Pauli"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2747,6 +3015,7 @@ static const Question L9[] = {
       {"Zagreb", "Zagrzeb", "Zagreb"},
       {"Trieste", "Triest", "Triest"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2757,6 +3026,7 @@ static const Question L9[] = {
       {"Jean-Auguste-Dominique Ingres", "Jean-Auguste-Dominique Ingres", "Jean-Auguste-Dominique Ingres"},
       {"Théodore Géricault", "Théodore Géricault", "Théodore Géricault"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2767,6 +3037,7 @@ static const Question L9[] = {
       {"Chemical combustion", "Spalanie chemiczne", "chemische Verbrennung"},
       {"Gravitational collapse", "Zapadanie grawitacyjne", "Gravitationskollaps"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2777,6 +3048,7 @@ static const Question L9[] = {
       {"Ovid", "Owidiusz", "Ovid"},
       {"Lucan", "Lukan", "Lucan"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2787,6 +3059,7 @@ static const Question L9[] = {
       {"Vietnam", "W Wietnamie", "Vietnam"},
       {"Laos", "W Laosie", "Laos"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2797,6 +3070,7 @@ static const Question L9[] = {
       {"Gioachino Rossini", "Gioachino Rossini", "Gioachino Rossini"},
       {"Gaetano Donizetti", "Gaetano Donizetti", "Gaetano Donizetti"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2807,6 +3081,7 @@ static const Question L9[] = {
       {"Caspian Sea", "Morze Kaspijskie", "Kaspisches Meer"},
       {"Lake Superior", "Górne", "Oberer See"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2817,11 +3092,12 @@ static const Question L9[] = {
       {"Aristotle", "Arystoteles", "Aristoteles"},
       {"Archimedes", "Archimedes", "Archimedes"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
 
-static const Question L10[] = {
+static const Question L9[] = {
   {
     {"In which year was the Peace of Westphalia signed?", "W którym roku zawarto pokój westfalski?", "In welchem Jahr wurde der Westfälische Frieden geschlossen?"},
     {
@@ -2830,6 +3106,7 @@ static const Question L10[] = {
       {"1701", "1701", "1701"},
       {"1555", "1555", "1555"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -2840,6 +3117,7 @@ static const Question L10[] = {
       {"Franz Kafka", "Franz Kafka", "Franz Kafka"},
       {"Robert Musil", "Robert Musil", "Robert Musil"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2850,6 +3128,7 @@ static const Question L10[] = {
       {"82", "82", "82"},
       {"29", "29", "29"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -2860,6 +3139,7 @@ static const Question L10[] = {
       {"Leoš Janáček", "Leoš Janáček", "Leoš Janáček"},
       {"Franz Liszt", "Franz Liszt", "Franz Liszt"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2870,6 +3150,7 @@ static const Question L10[] = {
       {"1453", "1453", "1453"},
       {"1525", "1525", "1525"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -2880,6 +3161,7 @@ static const Question L10[] = {
       {"Equivalence principle", "zasada równoważności", "Äquivalenzprinzip"},
       {"Correspondence principle", "zasada odpowiedniości", "Korrespondenzprinzip"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2890,6 +3172,7 @@ static const Question L10[] = {
       {"Peter Paul Rubens", "Peter Paul Rubens", "Peter Paul Rubens"},
       {"Frans Hals", "Frans Hals", "Frans Hals"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2900,6 +3183,7 @@ static const Question L10[] = {
       {"Hendrik Lorentz", "Hendrik Lorentz", "Hendrik Lorentz"},
       {"Max Planck", "Max Planck", "Max Planck"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -2910,6 +3194,7 @@ static const Question L10[] = {
       {"Stefan Zweig", "Stefan Zweig", "Stefan Zweig"},
       {"Joseph Roth", "Joseph Roth", "Joseph Roth"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2920,6 +3205,7 @@ static const Question L10[] = {
       {"Tg", "Tg", "Tg"},
       {"Tn", "Tn", "Tn"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -2930,6 +3216,7 @@ static const Question L10[] = {
       {"Dnieper", "Dniepr", "Dnepr"},
       {"Rhine", "Ren", "Rhein"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -2940,6 +3227,7 @@ static const Question L10[] = {
       {"Søren Kierkegaard", "Søren Kierkegaard", "Søren Kierkegaard"},
       {"Georg Wilhelm Friedrich Hegel", "Georg Wilhelm Friedrich Hegel", "Georg Wilhelm Friedrich Hegel"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2950,6 +3238,7 @@ static const Question L10[] = {
       {"1688", "1688", "1688"},
       {"1605", "1605", "1605"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -2960,6 +3249,7 @@ static const Question L10[] = {
       {"Gustav Holst", "Gustav Holst", "Gustav Holst"},
       {"Igor Stravinsky", "Igor Strawinski", "Igor Strawinsky"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -2970,6 +3260,7 @@ static const Question L10[] = {
       {"Dhaka", "Dhaka", "Dhaka"},
       {"Colombo", "Kolombo", "Colombo"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -2980,6 +3271,7 @@ static const Question L10[] = {
       {"Peter III", "Piotr III", "Peter III."},
       {"Ivan IV", "Iwan IV", "Iwan IV."}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -2990,6 +3282,7 @@ static const Question L10[] = {
       {"1588", "1588", "1588"},
       {"1526", "1526", "1526"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3000,6 +3293,7 @@ static const Question L10[] = {
       {"Zinc", "cynk", "Zink"},
       {"Nickel", "nikiel", "Nickel"}
     },
+    {"The table of elements follows atomic number, not the English spelling of the name.", "Układ okresowy idzie za liczbą atomową, nie za polską pisownią nazwy.", "Das Periodensystem folgt der Ordnungszahl, nicht der deutschen Schreibweise."},
     0
   },
   {
@@ -3010,6 +3304,7 @@ static const Question L10[] = {
       {"Alberto Moravia", "Alberto Moravia", "Alberto Moravia"},
       {"Primo Levi", "Primo Levi", "Primo Levi"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3020,6 +3315,7 @@ static const Question L10[] = {
       {"1.60 x 10^-19", "1.60 x 10^-19", "1.60 x 10^-19"},
       {"6.626 x 10^-34", "6.626 x 10^-34", "6.626 x 10^-34"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -3030,6 +3326,7 @@ static const Question L10[] = {
       {"Berlin", "Berlin", "Berlin"},
       {"London", "Londyn", "London"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3040,6 +3337,7 @@ static const Question L10[] = {
       {"Cerberus", "Cerber", "Kerberos"},
       {"Thanatos", "Tanatos", "Thanatos"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3050,6 +3348,7 @@ static const Question L10[] = {
       {"David Hume", "David Hume", "David Hume"},
       {"John Locke", "John Locke", "John Locke"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3060,6 +3359,7 @@ static const Question L10[] = {
       {"Sweden", "Szwecja", "Schweden"},
       {"Lithuania", "Litwa", "Litauen"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3070,6 +3370,7 @@ static const Question L10[] = {
       {"Johannes Brahms", "Johannes Brahms", "Johannes Brahms"},
       {"Gustav Mahler", "Gustav Mahler", "Gustav Mahler"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3080,11 +3381,9 @@ static const Question L10[] = {
       {"1812", "1812", "1812"},
       {"1798", "1798", "1798"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
-};
-
-static const Question L11[] = {
   {
     {"In which year did the Battle of White Mountain take place?", "W którym roku stoczono bitwę pod Białą Górą?", "In welchem Jahr fand die Schlacht am Weißen Berg statt?"},
     {
@@ -3093,6 +3392,7 @@ static const Question L11[] = {
       {"1648", "1648", "1648"},
       {"1683", "1683", "1683"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3103,6 +3403,7 @@ static const Question L11[] = {
       {"Georg Wilhelm Friedrich Hegel", "Georg Wilhelm Friedrich Hegel", "Georg Wilhelm Friedrich Hegel"},
       {"Johann Gottlieb Fichte", "Johann Gottlieb Fichte", "Johann Gottlieb Fichte"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3113,6 +3414,7 @@ static const Question L11[] = {
       {"U-234", "U-234", "U-234"},
       {"U-233", "U-233", "U-233"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -3123,6 +3425,7 @@ static const Question L11[] = {
       {"Jan van Eyck", "Jan van Eyck", "Jan van Eyck"},
       {"Lucas Cranach the Elder", "Lucas Cranach starszy", "Lucas Cranach der Ältere"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3133,6 +3436,7 @@ static const Question L11[] = {
       {"1871", "1871", "1871"},
       {"1918", "1918", "1918"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3143,6 +3447,7 @@ static const Question L11[] = {
       {"Leoš Janáček", "Leoš Janáček", "Leoš Janáček"},
       {"Pyotr Tchaikovsky", "Piotr Czajkowski", "Pjotr Tschaikowski"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3153,6 +3458,7 @@ static const Question L11[] = {
       {"Carl Friedrich Gauss", "Carl Friedrich Gauss", "Carl Friedrich Gauss"},
       {"Leonhard Euler", "Leonhard Euler", "Leonhard Euler"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3163,6 +3469,7 @@ static const Question L11[] = {
       {"Sola scriptura", "Sola scriptura", "Sola scriptura"},
       {"Deus vult", "Deus vult", "Deus vult"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -3173,6 +3480,7 @@ static const Question L11[] = {
       {"Zygmunt Krasiński", "Zygmunt Krasiński", "Zygmunt Krasiński"},
       {"Cyprian Norwid", "Cyprian Norwid", "Cyprian Norwid"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3183,6 +3491,7 @@ static const Question L11[] = {
       {"Yerevan", "Erywań", "Jerewan"},
       {"Baku", "Baku", "Baku"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
   {
@@ -3193,6 +3502,7 @@ static const Question L11[] = {
       {"Niels Bohr", "Niels Bohr", "Niels Bohr"},
       {"James Chadwick", "James Chadwick", "James Chadwick"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3203,6 +3513,7 @@ static const Question L11[] = {
       {"1701", "1701", "1701"},
       {"1620", "1620", "1620"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3213,6 +3524,7 @@ static const Question L11[] = {
       {"Albrecht Dürer", "Albrecht Dürer", "Albrecht Dürer"},
       {"Matthias Grünewald", "Matthias Grünewald", "Matthias Grünewald"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3223,6 +3535,7 @@ static const Question L11[] = {
       {"4.5 billion years", "4,5 miliarda lat", "4,5 Milliarden Jahre"},
       {"1600 years", "1600 lat", "1600 Jahre"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -3233,6 +3546,7 @@ static const Question L11[] = {
       {"Imre Lakatos", "Imre Lakatos", "Imre Lakatos"},
       {"Paul Feyerabend", "Paul Feyerabend", "Paul Feyerabend"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3243,6 +3557,7 @@ static const Question L11[] = {
       {"Arabian Sea", "Morze Arabskie", "Arabisches Meer"},
       {"Mediterranean Sea", "Morze Śródziemne", "Mittelmeer"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3253,6 +3568,7 @@ static const Question L11[] = {
       {"John Newlands", "John Newlands", "John Newlands"},
       {"Antoine Lavoisier", "Antoine Lavoisier", "Antoine Lavoisier"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3263,6 +3579,7 @@ static const Question L11[] = {
       {"Algeria", "Algieria", "Algerien"},
       {"Morocco", "Maroko", "Marokko"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3273,6 +3590,7 @@ static const Question L11[] = {
       {"Edmund Husserl", "Edmund Husserl", "Edmund Husserl"},
       {"Karl Jaspers", "Karl Jaspers", "Karl Jaspers"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3283,6 +3601,7 @@ static const Question L11[] = {
       {"Austria", "Austria", "Österreich"},
       {"Serbia", "Serbia", "Serbien"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -3293,6 +3612,7 @@ static const Question L11[] = {
       {"Positron", "pozyton", "Positron"},
       {"Neutrino", "neutrino", "Neutrino"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3303,6 +3623,7 @@ static const Question L11[] = {
       {"Bohumil Hrabal", "Bohumil Hrabal", "Bohumil Hrabal"},
       {"Jaroslav Hašek", "Jaroslav Hašek", "Jaroslav Hašek"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3313,6 +3634,7 @@ static const Question L11[] = {
       {"Morava", "Morawa", "March"},
       {"Danube", "Dunaj", "Donau"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -3323,6 +3645,7 @@ static const Question L11[] = {
       {"Francisco Goya", "Francisco Goya", "Francisco Goya"},
       {"Bartolomé Esteban Murillo", "Bartolomé Esteban Murillo", "Bartolomé Esteban Murillo"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3333,6 +3656,7 @@ static const Question L11[] = {
       {"1.602 x 10^-19 C", "1.602 x 10^-19 C", "1.602 x 10^-19 C"},
       {"3.00 x 10^8 m/s", "3.00 x 10^8 m/s", "3.00 x 10^8 m/s"}
     },
+    {"Count the usual modern form, not a rare variant.", "Licz zwykłą współczesną postać, nie rzadki wariant.", "Zählen Sie die übliche heutige Form, nicht eine seltene Variante."},
     0
   },
   {
@@ -3343,11 +3667,12 @@ static const Question L11[] = {
       {"Niamey", "Niamej", "Niamey"},
       {"Accra", "Akra", "Accra"}
     },
+    {"The seat of government is not always the largest or most famous city.", "Siedziba władz nie zawsze jest największym ani najsłynniejszym miastem.", "Der Regierungssitz ist nicht immer die größte oder bekannteste Stadt."},
     0
   },
 };
 
-static const Question L12[] = {
+static const Question L10[] = {
   {
     {"In which year was the Union of Lublin concluded?", "W którym roku zawarto unię lubelską?", "In welchem Jahr wurde die Lubliner Union geschlossen?"},
     {
@@ -3356,6 +3681,7 @@ static const Question L12[] = {
       {"1413", "1413", "1413"},
       {"1791", "1791", "1791"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3366,6 +3692,7 @@ static const Question L12[] = {
       {"Enrico Fermi", "Enrico Fermi", "Enrico Fermi"},
       {"Arnold Sommerfeld", "Arnold Sommerfeld", "Arnold Sommerfeld"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3376,6 +3703,7 @@ static const Question L12[] = {
       {"Bedřich Smetana", "Bedřich Smetana", "Bedřich Smetana"},
       {"Béla Bartók", "Béla Bartók", "Béla Bartók"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3386,6 +3714,7 @@ static const Question L12[] = {
       {"Hussite Wars", "wojny husyckie", "Hussitenkriege"},
       {"War of the Austrian Succession", "wojna o sukcesję austriacką", "Österreichischer Erbfolgekrieg"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3396,6 +3725,7 @@ static const Question L12[] = {
       {"+2", "+2", "+2"},
       {"+6", "+6", "+6"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3406,6 +3736,7 @@ static const Question L12[] = {
       {"Friedrich Schelling", "Friedrich Schelling", "Friedrich Schelling"},
       {"Johann Gottlieb Fichte", "Johann Gottlieb Fichte", "Johann Gottlieb Fichte"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3416,6 +3747,7 @@ static const Question L12[] = {
       {"Lucas Cranach the Elder", "Lucas Cranach starszy", "Lucas Cranach der Ältere"},
       {"Hans Holbein the Younger", "Hans Holbein młodszy", "Hans Holbein der Jüngere"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3426,6 +3758,7 @@ static const Question L12[] = {
       {"Surface topology", "topologia powierzchni", "Flächentopologie"},
       {"Graph theory", "teoria grafów", "Graphentheorie"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3436,6 +3769,7 @@ static const Question L12[] = {
       {"General relativity", "ogólna teoria względności", "allgemeine Relativitätstheorie"},
       {"Brownian motion alone", "wyłącznie ruchy Browna", "allein Brownsche Bewegung"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -3446,6 +3780,7 @@ static const Question L12[] = {
       {"Slovakia", "Słowacja", "Slowakei"},
       {"Austria", "Austria", "Österreich"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3456,6 +3791,7 @@ static const Question L12[] = {
       {"1919", "1919", "1919"},
       {"1921", "1921", "1921"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3466,6 +3802,7 @@ static const Question L12[] = {
       {"Serine", "seryna", "Serin"},
       {"Threonine", "treonina", "Threonin"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3476,6 +3813,7 @@ static const Question L12[] = {
       {"François Rabelais", "François Rabelais", "François Rabelais"},
       {"Michel de Montaigne", "Michel de Montaigne", "Michel de Montaigne"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3486,6 +3824,7 @@ static const Question L12[] = {
       {"Wenzel Anton von Kaunitz", "Wenzel Anton von Kaunitz", "Wenzel Anton von Kaunitz"},
       {"Johann Philipp Stadion", "Johann Philipp Stadion", "Johann Philipp Stadion"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -3496,6 +3835,7 @@ static const Question L12[] = {
       {"Ostrava", "Ostrawa", "Ostrau"},
       {"Liberec", "Liberec", "Reichenberg"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3506,6 +3846,7 @@ static const Question L12[] = {
       {"Robert Campin", "Robert Campin", "Robert Campin"},
       {"Hans Memling", "Hans Memling", "Hans Memling"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3516,6 +3857,7 @@ static const Question L12[] = {
       {"Yoichiro Nambu", "Yoichiro Nambu", "Yoichiro Nambu"},
       {"Masatoshi Koshiba", "Masatoshi Koshiba", "Masatoshi Koshiba"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3526,6 +3868,7 @@ static const Question L12[] = {
       {"1772", "1772", "1772"},
       {"1815", "1815", "1815"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3536,6 +3879,7 @@ static const Question L12[] = {
       {"Friedrich Schiller", "Friedrich Schiller", "Friedrich Schiller"},
       {"Gotthold Ephraim Lessing", "Gotthold Ephraim Lessing", "Gotthold Ephraim Lessing"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3546,6 +3890,7 @@ static const Question L12[] = {
       {"2", "2", "2"},
       {"8", "8", "8"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3556,6 +3901,7 @@ static const Question L12[] = {
       {"France", "Francja", "Frankreich"},
       {"Russia", "Rosja", "Russland"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -3566,6 +3912,7 @@ static const Question L12[] = {
       {"Gottlob Frege", "Gottlob Frege", "Gottlob Frege"},
       {"Rudolf Carnap", "Rudolf Carnap", "Rudolf Carnap"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3576,6 +3923,7 @@ static const Question L12[] = {
       {"Lombok Strait", "Cieśnina Lombok", "Lombokstraße"},
       {"Makassar Strait", "Cieśnina Makasarska", "Makassarstraße"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3586,6 +3934,7 @@ static const Question L12[] = {
       {"Franz Liszt", "Franz Liszt", "Franz Liszt"},
       {"Ernst von Dohnányi", "Ernst von Dohnányi", "Ernst von Dohnányi"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3596,6 +3945,7 @@ static const Question L12[] = {
       {"White dwarfs", "białe karły", "weiße Zwerge"},
       {"Quasars alone", "wyłącznie kwazary", "allein Quasare"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3606,11 +3956,9 @@ static const Question L12[] = {
       {"Jöns Jacob Berzelius", "Jöns Jacob Berzelius", "Jöns Jacob Berzelius"},
       {"Hermann Kolbe", "Hermann Kolbe", "Hermann Kolbe"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
-};
-
-static const Question L13[] = {
   {
     {"Who was the last Jagiellonian king of Poland?", "Kto był ostatnim Jagiellonem na polskim tronie?", "Wer war der letzte Jagiellonenkönig von Polen?"},
     {
@@ -3619,6 +3967,7 @@ static const Question L13[] = {
       {"Casimir IV Jagiellon", "Kazimierz IV Jagiellończyk", "Kasimir IV. Andreas"},
       {"John I Albert", "Jan I Olbracht", "Johann I. Albrecht"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3629,6 +3978,7 @@ static const Question L13[] = {
       {"Nuclear magnetic resonance", "magnetycznego rezonansu jądrowego", "kernmagnetischer Resonanz"},
       {"Photoelectric emission", "emisji fotoelektrycznej", "photoelektrischer Emission"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -3639,6 +3989,7 @@ static const Question L13[] = {
       {"Duccio", "Duccio", "Duccio"},
       {"Masaccio", "Masaccio", "Masaccio"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3649,6 +4000,7 @@ static const Question L13[] = {
       {"Peace of Augsburg", "pokój augsburski", "Augsburger Religionsfrieden"},
       {"Capitulation of Wittenberg", "kapitulacja wittenberska", "Wittenberger Kapitulation"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3659,6 +4011,7 @@ static const Question L13[] = {
       {"Thomas Bernhard", "Thomas Bernhard", "Thomas Bernhard"},
       {"Elias Canetti", "Elias Canetti", "Elias Canetti"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3669,6 +4022,7 @@ static const Question L13[] = {
       {"Cobalt-60", "kobalt-60", "Cobalt-60"},
       {"Technetium-99m", "technet-99m", "Technetium-99m"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3679,6 +4033,7 @@ static const Question L13[] = {
       {"Anton Webern", "Anton Webern", "Anton Webern"},
       {"Kurt Weill", "Kurt Weill", "Kurt Weill"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3689,6 +4044,7 @@ static const Question L13[] = {
       {"The Third Partition", "III rozbiorem", "der Dritten Teilung"},
       {"None of the partitions", "z żadnym rozbiorem", "keiner Teilung"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3699,6 +4055,7 @@ static const Question L13[] = {
       {"Riemann hypothesis", "hipoteza Riemanna", "Riemannsche Vermutung"},
       {"Hodge conjecture", "hipoteza Hodge'a", "Hodge-Vermutung"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3709,6 +4066,7 @@ static const Question L13[] = {
       {"Arthur Schopenhauer", "Arthur Schopenhauer", "Arthur Schopenhauer"},
       {"Georg Wilhelm Friedrich Hegel", "Georg Wilhelm Friedrich Hegel", "Georg Wilhelm Friedrich Hegel"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3719,6 +4077,7 @@ static const Question L13[] = {
       {"Antimony", "antymonu", "Antimon"},
       {"Arsenic", "arsenu", "Arsen"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3729,6 +4088,7 @@ static const Question L13[] = {
       {"Schmalkaldic War", "wojna szmalkaldzka", "Schmalkaldischer Krieg"},
       {"War of the Spanish Succession", "wojna o sukcesję hiszpańską", "Spanischer Erbfolgekrieg"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3739,6 +4099,7 @@ static const Question L13[] = {
       {"Joseph Louis Gay-Lussac", "Joseph Louis Gay-Lussac", "Joseph Louis Gay-Lussac"},
       {"Michael Faraday", "Michael Faraday", "Michael Faraday"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3749,6 +4110,7 @@ static const Question L13[] = {
       {"Ukraine", "Ukraina", "Ukraine"},
       {"Czech Republic", "Czechy", "Tschechien"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3759,6 +4121,7 @@ static const Question L13[] = {
       {"Francisco de Zurbarán", "Francisco de Zurbarán", "Francisco de Zurbarán"},
       {"Jusepe de Ribera", "Jusepe de Ribera", "Jusepe de Ribera"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3769,6 +4132,7 @@ static const Question L13[] = {
       {"Plasmas", "plazmy", "Plasmen"},
       {"Dielectrics", "dielektryków", "Dielektrika"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3779,6 +4143,7 @@ static const Question L13[] = {
       {"Erich Kästner", "Erich Kästner", "Erich Kästner"},
       {"Heinrich Mann", "Heinrich Mann", "Heinrich Mann"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3789,6 +4154,7 @@ static const Question L13[] = {
       {"An enolate", "enolanu", "einem Enolat"},
       {"A carbene", "karbenu", "einem Carben"}
     },
+    {"Name the tissue by the substance it makes or the work it does.", "Nazwij tkankę po substancji, którą wytwarza, albo po pracy, którą wykonuje.", "Benennen Sie das Gewebe nach dem Stoff, den es bildet, oder nach seiner Arbeit."},
     0
   },
   {
@@ -3799,6 +4165,7 @@ static const Question L13[] = {
       {"Wenceslaus IV", "Wacław IV", "Wenzel IV."},
       {"Rudolf II", "Rudolf II", "Rudolf II."}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3809,6 +4176,7 @@ static const Question L13[] = {
       {"Henry", "henry", "Henry"},
       {"Gauss", "gauss", "Gauss"}
     },
+    {"Compare size, position, and the neighbouring bodies named in the answers.", "Porównaj wielkość, położenie i sąsiednie obiekty z odpowiedzi.", "Vergleichen Sie Größe, Lage und die in den Antworten genannten Nachbarn."},
     0
   },
   {
@@ -3819,6 +4187,7 @@ static const Question L13[] = {
       {"Mother Teresa", "Matka Teresa", "Mutter Teresa"},
       {"Emily Greene Balch", "Emily Greene Balch", "Emily Greene Balch"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -3829,6 +4198,7 @@ static const Question L13[] = {
       {"Vienna", "Wiedeń", "Wien"},
       {"Krakow", "Kraków", "Krakau"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3839,6 +4209,7 @@ static const Question L13[] = {
       {"Richard Strauss", "Richard Strauss", "Richard Strauss"},
       {"Jean Sibelius", "Jean Sibelius", "Jean Sibelius"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3849,6 +4220,7 @@ static const Question L13[] = {
       {"Charles V", "Karol V", "Karl V."},
       {"Joseph I", "Józef I", "Joseph I."}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3859,6 +4231,7 @@ static const Question L13[] = {
       {"Crystallography", "krystalografia", "Kristallographie"},
       {"Phonetics", "fonetyka", "Phonetik"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3869,11 +4242,12 @@ static const Question L13[] = {
       {"Rudolf Clausius", "Rudolf Clausius", "Rudolf Clausius"},
       {"Lord Kelvin", "lord Kelvin", "Lord Kelvin"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
 };
 
-static const Question L14[] = {
+static const Question L11[] = {
   {
     {"In which year did Louis I of Hungary grant the Privilege of Kosice to the Polish nobility?", "W którym roku Ludwik Węgierski nadał szlachcie przywilej koszycki?", "In welchem Jahr gewährte Ludwig I. von Ungarn der polnischen Szlachta das Kaschauer Privileg?"},
     {
@@ -3882,6 +4256,7 @@ static const Question L14[] = {
       {"1386", "1386", "1386"},
       {"1413", "1413", "1413"}
     },
+    {"Place the event among neighbouring treaties, battles, or reforms of the same generation.", "Umieść wydarzenie wśród pobliskich traktatów, bitew lub reform tej samej epoki.", "Ordnen Sie das Ereignis benachbarten Verträgen, Schlachten oder Reformen derselben Zeit zu."},
     0
   },
   {
@@ -3892,6 +4267,7 @@ static const Question L14[] = {
       {"Torun", "Toruń", "Thorn"},
       {"Wroclaw", "Wrocław", "Breslau"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3902,6 +4278,7 @@ static const Question L14[] = {
       {"G. H. Hardy and John Edensor Littlewood", "G. H. Hardy i John Edensor Littlewood", "G. H. Hardy und John Edensor Littlewood"},
       {"Émile Borel and Henri Lebesgue", "Émile Borel i Henri Lebesgue", "Émile Borel und Henri Lebesgue"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3912,6 +4289,7 @@ static const Question L14[] = {
       {"Giovanni Bellini", "Giovanni Bellini", "Giovanni Bellini"},
       {"Tintoretto", "Tintoretto", "Tintoretto"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3922,6 +4300,7 @@ static const Question L14[] = {
       {"Peace of Melno", "pokój mełneński", "Frieden vom Melnosee"},
       {"Peace of Krakow", "pokój krakowski", "Krakauer Frieden"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -3932,6 +4311,7 @@ static const Question L14[] = {
       {"Claude Cohen-Tannoudji", "Claude Cohen-Tannoudji", "Claude Cohen-Tannoudji"},
       {"Theodor W. Hänsch", "Theodor W. Hänsch", "Theodor W. Hänsch"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -3942,6 +4322,7 @@ static const Question L14[] = {
       {"Bedřich Smetana", "Bedřich Smetana", "Bedřich Smetana"},
       {"Josef Suk", "Josef Suk", "Josef Suk"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3952,6 +4333,7 @@ static const Question L14[] = {
       {"Gershom Scholem", "Gershom Scholem", "Gershom Scholem"},
       {"Hermann Cohen", "Hermann Cohen", "Hermann Cohen"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -3962,6 +4344,7 @@ static const Question L14[] = {
       {"I-131", "I-131", "I-131"},
       {"I-125", "I-125", "I-125"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3972,6 +4355,7 @@ static const Question L14[] = {
       {"Louis II", "Ludwik II", "Ludwig II."},
       {"Sigismund I", "Zygmunt I", "Sigismund I."}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -3982,6 +4366,7 @@ static const Question L14[] = {
       {"Carl Wilhelm Scheele", "Carl Wilhelm Scheele", "Carl Wilhelm Scheele"},
       {"Henri Becquerel", "Henri Becquerel", "Henri Becquerel"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -3992,6 +4377,7 @@ static const Question L14[] = {
       {"Portinari Altarpiece", "Ołtarz Portinarich", "Portinari-Altar"},
       {"Merode Altarpiece", "Ołtarz Merode", "Merode-Altar"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4002,6 +4388,7 @@ static const Question L14[] = {
       {"Serbia", "Serbia", "Serbien"},
       {"Italy", "Włochy", "Italien"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4012,6 +4399,7 @@ static const Question L14[] = {
       {"Jan Dlugosz", "Jan Długosz", "Jan Długosz"},
       {"Cosmas of Prague", "Kosmas z Pragi", "Cosmas von Prag"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4022,6 +4410,7 @@ static const Question L14[] = {
       {"Heike Kamerlingh Onnes", "Heike Kamerlingh Onnes", "Heike Kamerlingh Onnes"},
       {"Johannes Diderik van der Waals", "Johannes Diderik van der Waals", "Johannes Diderik van der Waals"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -4032,6 +4421,7 @@ static const Question L14[] = {
       {"Bibliotheca Apostolica", "Bibliotheca Apostolica", "Bibliotheca Apostolica"},
       {"Bibliotheca Ambrosiana", "Bibliotheca Ambrosiana", "Bibliotheca Ambrosiana"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4042,6 +4432,7 @@ static const Question L14[] = {
       {"Felix Mendelssohn", "Felix Mendelssohn", "Felix Mendelssohn"},
       {"Franz Liszt", "Franz Liszt", "Franz Liszt"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -4052,6 +4443,7 @@ static const Question L14[] = {
       {"Otto Diels", "Otto Diels", "Otto Diels"},
       {"Hermann Staudinger", "Hermann Staudinger", "Hermann Staudinger"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4062,6 +4454,7 @@ static const Question L14[] = {
       {"Casimir IV", "Kazimierzowi IV", "Kasimir IV."},
       {"Stephen Bathory", "Stefanowi Batoremu", "Stephan Báthory"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4072,6 +4465,7 @@ static const Question L14[] = {
       {"Margery Kempe", "Margery Kempe", "Margery Kempe"},
       {"Marie de France", "Marie de France", "Marie de France"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -4082,6 +4476,7 @@ static const Question L14[] = {
       {"Helium and lithium", "helu i litu", "Helium und Lithium"},
       {"Uranium and thorium", "uranu i toru", "Uran und Thorium"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4092,6 +4487,7 @@ static const Question L14[] = {
       {"Peter Parler", "Piotrowi Parlerowi", "Peter Parler"},
       {"Veit Stoss", "Witowi Stwoszowi", "Veit Stoß"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
   {
@@ -4102,6 +4498,7 @@ static const Question L14[] = {
       {"First Peace of Thorn", "I pokój toruński", "Erster Frieden von Thorn"},
       {"Peace of Brest", "pokój brzeski", "Frieden von Brest"}
     },
+    {"Wars and treaties are dated by the campaign or the signing, not by later memory.", "Wojny i traktaty datuje się kampanią lub podpisaniem, nie późniejszą pamięcią.", "Kriege und Verträge datiert man nach Feldzug oder Unterzeichnung, nicht nach späterer Erinnerung."},
     0
   },
   {
@@ -4112,6 +4509,7 @@ static const Question L14[] = {
       {"Enrico Fermi", "Enrico Fermi", "Enrico Fermi"},
       {"Bruno Pontecorvo", "Bruno Pontecorvo", "Bruno Pontecorvo"}
     },
+    {"The award follows the field of the work, not later fame alone.", "Wyróżnienie idzie za dziedziną pracy, nie tylko za późniejszą sławą.", "Die Auszeichnung folgt dem Fach der Arbeit, nicht nur späterem Ruhm."},
     0
   },
   {
@@ -4122,6 +4520,7 @@ static const Question L14[] = {
       {"Elias Canetti", "Elias Canetti", "Elias Canetti"},
       {"Alfred Döblin", "Alfred Döblin", "Alfred Döblin"}
     },
+    {"Match the work to the author's language, period, and usual form.", "Dopasuj dzieło do języka, epoki i zwykłej formy autora.", "Ordnen Sie das Werk Sprache, Epoche und üblicher Form des Urhebers zu."},
     0
   },
   {
@@ -4132,16 +4531,17 @@ static const Question L14[] = {
       {"Taurus", "Byk", "Stier"},
       {"Andromeda", "Andromeda", "Andromeda"}
     },
+    {"Read the question for the field it belongs to, then weigh each answer against that field.", "Odczytaj dziedzinę pytania i zestaw z nią każdą odpowiedź.", "Lesen Sie das Fach der Frage und prüfen Sie jede Antwort daran."},
     0
   },
 };
 
 static const Question *const LEVELS[N_LEVELS] = {
-  L0, L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11, L12, L13, L14
+  L0, L1, L2, L3, L4, L5, L6, L7, L8, L9, L10, L11
 };
 
 static const int LEVEL_N[N_LEVELS] = {
-  28, 28, 28, 27, 27, 30, 27, 30, 27, 27, 26, 26, 26, 26, 26
+  28, 28, 28, 27, 57, 27, 30, 27, 27, 52, 52, 26
 };
 
 int questions_count(int level) {

@@ -1,6 +1,6 @@
 from qfmt import C
 
-# Hard ladder rungs. Answer lists: index 0 is always correct.
+# Harder examination steps. Answer lists: index 0 is always correct.
 
 L11 = [
     C("In which year was the Peace of Westphalia signed?",

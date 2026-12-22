@@ -13,22 +13,22 @@
 #include <time.h>
 
 #define APP_CREDIT "made by Mateusz Blumensztajn (Sableworks)"
-#define SAVE_FILE FLASHDIR "/.quizladder.ini"
+#define SAVE_FILE FLASHDIR "/.quaestio.ini"
 #define SPLASH_MS 1400
 #define DRUM_MS 750
-#define SPLASH_TIMER "m_splash"
-#define DRUM_TIMER "m_drum"
+#define SPLASH_TIMER "q_splash"
+#define DRUM_TIMER "q_drum"
 
-#define COL_BG WHITE
-#define COL_PANEL WHITE
-#define COL_INK BLACK
-#define COL_MUTED DGRAY
-#define COL_LINE BLACK
-#define COL_WASH LGRAY
-#define COL_INV BLACK
-#define COL_ON_INV WHITE
-#define COL_GREEN 0x1B7A3A
-#define COL_RED 0xB01C1C
+#define COL_BG 0xF3EDE0
+#define COL_PANEL 0xF8F3E8
+#define COL_INK 0x1C140C
+#define COL_MUTED 0x5A4636
+#define COL_LINE 0x3C2A1C
+#define COL_WASH 0xE6D9C4
+#define COL_INV 0x2A2118
+#define COL_ON_INV 0xF8F3E8
+#define COL_ACCENT 0x8C3B2A
+#define COL_OLIVE 0x3A5340
 
 #define FONT_TITLE 36
 #define FONT_Q 28
@@ -44,7 +44,7 @@ enum {
   UI_HELP,
   UI_SCORES,
   UI_STAKE,
-  UI_LADDER,
+  UI_RANKS,
   UI_PLAY,
   UI_CONFIRM,
   UI_DRUM,
@@ -60,11 +60,11 @@ enum {
   CONFIRM_NEW = 3
 };
 
-enum { OV_NONE = 0, OV_PHONE = 1, OV_AUDIENCE = 2 };
+enum { OV_NONE = 0, OV_NOTA = 1 };
 
 static struct {
   int sw, sh;
-  ifont *f_title, *f_q, *f_ans, *f_ui, *f_small, *f_ladder;
+  ifont *f_title, *f_q, *f_ans, *f_ui, *f_small, *f_rank;
   int screen, return_screen;
   int splash;
   int confirm_kind;
@@ -77,7 +77,7 @@ static struct {
   int down, dx, dy;
   irect a_rect[4];
   irect life_rect[3];
-  irect walk_rect, lock_rect, prize_rect, ov_ok;
+  irect walk_rect, lock_rect, rank_rect, ov_ok;
   irect menu_rect[8];
   int menu_n;
   irect yes_rect, no_rect;
@@ -105,12 +105,24 @@ static irect mkrect(int x, int y, int w, int h) {
   return r;
 }
 
-static void fill_bg(void) { ClearScreen(); }
+static void fill_bg(void) {
+  ClearScreen();
+  FillArea(0, 0, g.sw, g.sh, COL_BG);
+}
 
 static void draw_frame(int x, int y, int w, int h, int fill, int border) {
   FillArea(x, y, w, h, fill);
   DrawRect(x, y, w, h, border);
   DrawRect(x + 1, y + 1, w - 2, h - 2, border);
+}
+
+static void draw_meander(int y) {
+  int x;
+  DrawLine(24, y, g.sw - 24, y, COL_LINE);
+  DrawLine(24, y + 6, g.sw - 24, y + 6, COL_LINE);
+  for (x = 28; x < g.sw - 36; x += 16) {
+    DrawRect(x, y + 1, 8, 5, COL_ACCENT);
+  }
 }
 
 static void set_ui_font(ifont *f, int color) {
@@ -139,8 +151,8 @@ static void close_fonts(void) {
   if (g.f_ans) CloseFont(g.f_ans);
   if (g.f_ui) CloseFont(g.f_ui);
   if (g.f_small) CloseFont(g.f_small);
-  if (g.f_ladder) CloseFont(g.f_ladder);
-  g.f_title = g.f_q = g.f_ans = g.f_ui = g.f_small = g.f_ladder = NULL;
+  if (g.f_rank) CloseFont(g.f_rank);
+  g.f_title = g.f_q = g.f_ans = g.f_ui = g.f_small = g.f_rank = NULL;
 }
 
 static void draw_credit_footer(void) {
@@ -154,25 +166,12 @@ static void draw_x(int x, int y, int w, int h) {
 }
 
 static void draw_life_icon(irect r, int kind, int used) {
-  int cx = r.x + r.w / 2;
-  int cy = r.y + r.h / 2 - 6;
+  const char *lab = S(STR_HELP_NOTA);
+  if (kind == 1) lab = S(STR_HELP_UNA);
+  if (kind == 2) lab = S(STR_HELP_ALIA);
   draw_frame(r.x, r.y, r.w, r.h, used ? COL_WASH : COL_PANEL, used ? COL_MUTED : COL_LINE);
-  set_ui_font(g.f_small, used ? COL_MUTED : COL_INK);
-  if (kind == 0) {
-    DrawTextRect(r.x, cy - 10, r.w, 28, "50:50", ALIGN_CENTER | VALIGN_MIDDLE);
-  } else if (kind == 1) {
-    DrawRect(cx - 10, cy - 14, 20, 28, COL_INK);
-    DrawLine(cx, cy + 14, cx, cy + 20, COL_INK);
-    DrawLine(cx - 8, cy + 20, cx + 8, cy + 20, COL_INK);
-    DrawTextRect(r.x + 2, r.y + r.h - 20, r.w - 4, 18, S(STR_LIFELINE_PHONE),
-                 ALIGN_CENTER | VALIGN_MIDDLE | DOTS);
-  } else {
-    FillArea(cx - 16, cy - 2, 8, 10, COL_INK);
-    FillArea(cx - 4, cy - 6, 8, 14, COL_INK);
-    FillArea(cx + 8, cy - 2, 8, 10, COL_INK);
-    DrawTextRect(r.x + 2, r.y + r.h - 20, r.w - 4, 18, S(STR_LIFELINE_AUDIENCE),
-                 ALIGN_CENTER | VALIGN_MIDDLE | DOTS);
-  }
+  set_ui_font(g.f_ui, used ? COL_MUTED : COL_INK);
+  DrawTextRect(r.x, r.y, r.w, r.h, lab, ALIGN_CENTER | VALIGN_MIDDLE);
   if (used) draw_x(r.x, r.y, r.w, r.h);
 }
 
@@ -187,10 +186,12 @@ static void layout_menu_buttons(int n, int top) {
 
 static void draw_splash(void) {
   fill_bg();
+  draw_meander(48);
   set_ui_font(g.f_title, COL_INK);
   DrawTextRect(24, g.sh / 2 - 140, g.sw - 48, 90, S(STR_APP), ALIGN_CENTER | VALIGN_MIDDLE);
   set_ui_font(g.f_ui, COL_INK);
   DrawTextRect(32, g.sh / 2 - 30, g.sw - 64, 70, S(STR_TAGLINE), ALIGN_CENTER | VALIGN_TOP);
+  draw_meander(g.sh - 88);
   draw_credit_footer();
   FullUpdate();
 }
@@ -215,11 +216,12 @@ static void draw_menu(void) {
     n = 5;
   }
   fill_bg();
+  draw_meander(18);
   set_ui_font(g.f_title, COL_INK);
-  DrawTextRect(20, 28, g.sw - 40, 70, S(STR_APP), ALIGN_CENTER | VALIGN_MIDDLE);
+  DrawTextRect(20, 32, g.sw - 40, 64, S(STR_APP), ALIGN_CENTER | VALIGN_MIDDLE);
   set_ui_font(g.f_small, COL_MUTED);
-  DrawTextRect(24, 100, g.sw - 48, 40, S(STR_TAGLINE), ALIGN_CENTER | VALIGN_TOP);
-  layout_menu_buttons(n, 160);
+  DrawTextRect(24, 98, g.sw - 48, 36, S(STR_TAGLINE), ALIGN_CENTER | VALIGN_TOP);
+  layout_menu_buttons(n, 150);
   if (g.menu_sel >= n) g.menu_sel = 0;
   for (i = 0; i < n; i++) draw_choice(g.menu_rect[i], labels[i], i == g.menu_sel);
   draw_credit_footer();
@@ -270,7 +272,7 @@ static void draw_help(void) {
 }
 
 static void draw_scores(void) {
-  char line[160], money[48], date[24], st[80];
+  char line[160], date[24], st[80];
   int i, y;
   fill_bg();
   set_ui_font(g.f_title, COL_INK);
@@ -280,7 +282,7 @@ static void draw_scores(void) {
   DrawTextRect(24, 64, g.sw - 48, 24, st, ALIGN_CENTER | VALIGN_MIDDLE);
   snprintf(st, sizeof(st), S(STR_STATS_BEST), g.game.best_level);
   DrawTextRect(24, 88, g.sw / 2 - 16, 24, st, ALIGN_CENTER | VALIGN_MIDDLE);
-  snprintf(st, sizeof(st), S(STR_STATS_PERFECT), g.game.perfects);
+  snprintf(st, sizeof(st), S(STR_STATS_DOCTORS), g.game.doctors);
   DrawTextRect(g.sw / 2, 88, g.sw / 2 - 16, 24, st, ALIGN_CENTER | VALIGN_MIDDLE);
   if (g.game.score_n <= 0) {
     set_ui_font(g.f_ui, COL_INK);
@@ -288,9 +290,9 @@ static void draw_scores(void) {
   } else {
     y = 124;
     for (i = 0; i < g.game.score_n; i++) {
-      game_format_money(g.game.scores[i].lang, g.game.scores[i].amount, money, sizeof(money));
       game_format_date(g.game.scores[i].when, date, sizeof(date));
-      snprintf(line, sizeof(line), "%d.  %s   ·   %s", i + 1, money, date);
+      snprintf(line, sizeof(line), "%d.  %s   ·   %s", i + 1,
+               game_rank_name(g.game.scores[i].rank), date);
       draw_frame(32, y, g.sw - 64, 52, COL_PANEL, COL_LINE);
       set_ui_font(g.f_ans, COL_INK);
       DrawTextRect(44, y, g.sw - 88, 52, line, ALIGN_LEFT | VALIGN_MIDDLE | DOTS);
@@ -302,62 +304,62 @@ static void draw_scores(void) {
   FullUpdate();
 }
 
-static void draw_ladder_body(void) {
-  int top = 80, h = g.sh - 180, row = h / N_LEVELS, i;
-  char buf[48];
+static void draw_ranks_body(void) {
+  int top = 88, h = g.sh - 190, row = h / N_RANKS, i;
+  int held = game_held_rank(&g.game);
   draw_frame(36, top, g.sw - 72, h, COL_PANEL, COL_LINE);
-  for (i = N_LEVELS - 1; i >= 0; i--) {
-    int yi = top + 6 + (N_LEVELS - 1 - i) * row;
-    int cur = (g.game.level == i && g.game.status == GAME_PLAYING);
-    int passed = (g.game.level > i) || (g.game.status == GAME_WON);
+  for (i = N_RANKS - 1; i >= 0; i--) {
+    int yi = top + 8 + (N_RANKS - 1 - i) * row;
+    int cur = (held == i && g.game.status == GAME_PLAYING);
+    int passed = held > i || g.game.status == GAME_WON;
     int fill = COL_PANEL, tc = COL_INK;
+    char lab[80];
     if (cur) {
       fill = COL_INV;
       tc = COL_ON_INV;
     } else if (passed) {
       fill = COL_WASH;
     }
-    FillArea(40, yi, g.sw - 80, row - 4, fill);
-    if (game_is_safe_level(i) && !cur) DrawRect(40, yi, g.sw - 80, row - 4, COL_LINE);
-    game_format_money(game_prize_lang(&g.game), game_prize(game_prize_lang(&g.game), i), buf,
-                      sizeof(buf));
-    set_ui_font(g.f_ladder, tc);
-    DrawTextRect(56, yi, g.sw - 112, row - 4, buf, ALIGN_CENTER | VALIGN_MIDDLE);
+    FillArea(42, yi, g.sw - 84, row - 8, fill);
+    if ((i == RANK_SCHOLARIS || i == RANK_MAGISTER) && !cur)
+      DrawRect(42, yi, g.sw - 84, row - 8, COL_ACCENT);
+    snprintf(lab, sizeof(lab), "%s", game_rank_name(i));
+    set_ui_font(g.f_q, tc);
+    DrawTextRect(56, yi, g.sw - 112, row - 8, lab, ALIGN_CENTER | VALIGN_MIDDLE);
   }
 }
 
-static void draw_ladder(void) {
+static void draw_ranks(void) {
   fill_bg();
   set_ui_font(g.f_title, COL_INK);
-  DrawTextRect(16, 16, g.sw - 32, 52, S(STR_LADDER), ALIGN_CENTER | VALIGN_MIDDLE);
-  draw_ladder_body();
+  DrawTextRect(16, 16, g.sw - 32, 52, S(STR_RANKS), ALIGN_CENTER | VALIGN_MIDDLE);
+  draw_ranks_body();
   g.ok_rect = mkrect(80, g.sh - 84, g.sw - 160, 64);
   draw_choice(g.ok_rect, S(STR_BACK), 1);
   FullUpdate();
 }
 
 static void draw_stake(void) {
-  char qn[80], money[48], gbuf[48], line[128];
-  long guar;
+  char qn[80], line[128];
+  int sitting;
   fill_bg();
+  draw_meander(40);
   set_ui_font(g.f_title, COL_INK);
-  DrawTextRect(24, 80, g.sw - 48, 60, S(STR_LETS_PLAY), ALIGN_CENTER | VALIGN_MIDDLE);
+  DrawTextRect(24, 80, g.sw - 48, 60, S(STR_BEGIN), ALIGN_CENTER | VALIGN_MIDDLE);
   snprintf(qn, sizeof(qn), S(STR_Q_OF), g.game.level + 1);
   set_ui_font(g.f_q, COL_INK);
   DrawTextRect(24, 160, g.sw - 48, 50, qn, ALIGN_CENTER | VALIGN_MIDDLE);
+  sitting = game_rank_for_corrects(g.game.level + 1);
   set_ui_font(g.f_ui, COL_INK);
-  DrawTextRect(24, 230, g.sw - 48, 40, S(STR_PLAYING_FOR), ALIGN_CENTER | VALIGN_MIDDLE);
-  game_format_money(game_prize_lang(&g.game), game_current_question_prize(&g.game), money,
-                    sizeof(money));
-  set_ui_font(g.f_title, COL_INK);
-  DrawTextRect(24, 280, g.sw - 48, 70, money, ALIGN_CENTER | VALIGN_MIDDLE);
-  guar = game_guaranteed(&g.game);
-  game_format_money(game_prize_lang(&g.game), guar, gbuf, sizeof(gbuf));
-  snprintf(line, sizeof(line), "%s: %s", S(STR_GUARANTEED_NOW), gbuf);
+  DrawTextRect(24, 230, g.sw - 48, 40, S(STR_SITTING_FOR), ALIGN_CENTER | VALIGN_MIDDLE);
+  set_ui_font(g.f_title, COL_ACCENT);
+  DrawTextRect(24, 280, g.sw - 48, 70, game_rank_name(sitting), ALIGN_CENTER | VALIGN_MIDDLE);
+  snprintf(line, sizeof(line), "%s: %s", S(STR_HELD_NOW),
+           game_rank_name(game_rank_for_corrects(g.game.level)));
   set_ui_font(g.f_small, COL_MUTED);
   DrawTextRect(24, 360, g.sw - 48, 40, line, ALIGN_CENTER | VALIGN_MIDDLE);
-  g.prize_rect = mkrect(80, 450, g.sw - 160, 70);
-  draw_choice(g.prize_rect, S(STR_LADDER), 0);
+  g.rank_rect = mkrect(80, 450, g.sw - 160, 70);
+  draw_choice(g.rank_rect, S(STR_RANKS), 0);
   g.ok_rect = mkrect(80, g.sh - 120, g.sw - 160, 80);
   draw_choice(g.ok_rect, S(STR_CONTINUE), 1);
   FullUpdate();
@@ -419,22 +421,21 @@ static void draw_answer_slot(int slot, int reveal) {
 
 static void draw_play_chrome(int reveal) {
   const Question *q;
-  char head[96], money[48], qn[48];
+  char head[96], qn[48];
   int m = 16, y, qh, i;
 
   layout_play();
   for (i = 0; i < 3; i++) {
-    int used = (i == 0) ? g.game.used_5050 : (i == 1) ? g.game.used_phone : g.game.used_audience;
+    int used = (i == 0) ? g.game.used_nota : (i == 1) ? g.game.used_una : g.game.used_alia;
     draw_life_icon(g.life_rect[i], i, used);
   }
-  game_format_money(game_prize_lang(&g.game), game_current_question_prize(&g.game), money,
-                    sizeof(money));
   snprintf(qn, sizeof(qn), S(STR_Q_OF), g.game.level + 1);
-  snprintf(head, sizeof(head), "%s   ·   %s", qn, money);
+  snprintf(head, sizeof(head), "%s   ·   %s", qn,
+           game_rank_name(game_rank_for_corrects(g.game.level + 1)));
   y = g.life_rect[0].y + g.life_rect[0].h + 10;
-  g.prize_rect = mkrect(m, y, g.sw - 2 * m, 36);
+  g.rank_rect = mkrect(m, y, g.sw - 2 * m, 36);
   set_ui_font(g.f_small, COL_INK);
-  DrawTextRect(g.prize_rect.x, g.prize_rect.y, g.prize_rect.w, g.prize_rect.h, head,
+  DrawTextRect(g.rank_rect.x, g.rank_rect.y, g.rank_rect.w, g.rank_rect.h, head,
                ALIGN_CENTER | VALIGN_MIDDLE);
   y += 40;
   qh = g.a_rect[0].y - y - 10;
@@ -444,47 +445,22 @@ static void draw_play_chrome(int reveal) {
                (q && q->text[Tlang()]) ? q->text[Tlang()] : "",
                ALIGN_LEFT | VALIGN_TOP | HYPHENS);
   for (i = 0; i < 4; i++) draw_answer_slot(i, reveal);
-  draw_choice(g.walk_rect, S(STR_WALK), 0);
+  draw_choice(g.walk_rect, S(STR_LEAVE), 0);
   draw_choice(g.lock_rect, S(STR_LOCK), g.game.selected >= 0 && !reveal);
 }
 
 static void draw_overlay_card(void) {
   const Question *q = game_question(&g.game);
-  int y0 = g.sh * 55 / 100;
-  char line[360];
-  int i;
+  int y0 = g.sh * 52 / 100;
+  const char *note = "";
   FillArea(0, y0, g.sw, g.sh - y0, COL_PANEL);
   DrawLine(0, y0, g.sw, y0, COL_LINE);
   DrawLine(0, y0 + 1, g.sw, y0 + 1, COL_LINE);
-  if (g.overlay == OV_PHONE) {
-    int slot = g.game.friend_slot;
-    int sid = STR_PHONE_GUESS;
-    const char *ans = "";
-    if (g.game.friend_sure >= 2) sid = STR_PHONE_SURE;
-    else if (g.game.friend_sure == 1) sid = STR_PHONE_THINK;
-    if (q && slot >= 0) ans = q->ans[game_canonical(&g.game, slot)][Tlang()];
-    snprintf(line, sizeof(line), "%c:  %s", LETTER[slot < 0 ? 0 : slot], ans);
-    set_ui_font(g.f_ui, COL_INK);
-    DrawTextRect(24, y0 + 16, g.sw - 48, 40, S(sid), ALIGN_CENTER | VALIGN_MIDDLE);
-    set_ui_font(g.f_q, COL_INK);
-    DrawTextRect(32, y0 + 60, g.sw - 64, 80, line, ALIGN_CENTER | VALIGN_MIDDLE | HYPHENS);
-  } else if (g.overlay == OV_AUDIENCE) {
-    int left = 40, bw = g.sw - 80, bh = 48;
-    set_ui_font(g.f_ui, COL_INK);
-    DrawTextRect(24, y0 + 8, g.sw - 48, 32, S(STR_AUDIENCE_TITLE), ALIGN_CENTER | VALIGN_MIDDLE);
-    for (i = 0; i < 4; i++) {
-      int yy = y0 + 48 + i * (bh + 6);
-      int w = (bw * g.game.audience_pct[i]) / 100;
-      char lab[32];
-      if (game_slot_hidden(&g.game, i)) continue;
-      if (w < 6 && g.game.audience_pct[i] > 0) w = 6;
-      DrawRect(left, yy, bw, bh, COL_LINE);
-      if (w > 2) FillArea(left + 1, yy + 1, w - 2, bh - 2, COL_INV);
-      snprintf(lab, sizeof(lab), "%c   %d%%", LETTER[i], g.game.audience_pct[i]);
-      set_ui_font(g.f_ans, (w > bw / 3) ? COL_ON_INV : COL_INK);
-      DrawTextRect(left + 10, yy, bw - 20, bh, lab, ALIGN_LEFT | VALIGN_MIDDLE);
-    }
-  }
+  if (q && q->note[Tlang()]) note = q->note[Tlang()];
+  set_ui_font(g.f_ui, COL_ACCENT);
+  DrawTextRect(24, y0 + 16, g.sw - 48, 36, S(STR_NOTA_TITLE), ALIGN_CENTER | VALIGN_MIDDLE);
+  set_ui_font(g.f_q, COL_INK);
+  DrawTextRect(32, y0 + 60, g.sw - 64, 160, note, ALIGN_CENTER | VALIGN_TOP | HYPHENS);
   g.ov_ok = mkrect(80, g.sh - 74, g.sw - 160, 58);
   draw_choice(g.ov_ok, S(STR_OK), 1);
 }
@@ -503,24 +479,22 @@ static void redraw_answers_partial(void) {
   y1 = g.lock_rect.y + g.lock_rect.h;
   FillArea(0, y0, g.sw, y1 - y0, COL_BG);
   for (i = 0; i < 4; i++) draw_answer_slot(i, 0);
-  draw_choice(g.walk_rect, S(STR_WALK), 0);
+  draw_choice(g.walk_rect, S(STR_LEAVE), 0);
   draw_choice(g.lock_rect, S(STR_LOCK), g.game.selected >= 0);
   PartialUpdate(0, y0, g.sw, y1 - y0);
 }
 
 static void draw_confirm(void) {
-  char money[48], body[192];
-  long amt;
   fill_bg();
   set_ui_font(g.f_title, COL_INK);
   if (g.confirm_kind == CONFIRM_WALK) {
-    amt = game_walk_amount(&g.game);
-    game_format_money(game_prize_lang(&g.game), amt, money, sizeof(money));
+    int rank = game_walk_rank(&g.game);
     DrawTextRect(24, 160, g.sw - 48, 90,
-                 (amt <= 0) ? S(STR_WALK_ZERO) : S(STR_WALK_Q), ALIGN_CENTER | VALIGN_MIDDLE);
-    if (amt > 0) {
-      set_ui_font(g.f_title, COL_INK);
-      DrawTextRect(24, 260, g.sw - 48, 70, money, ALIGN_CENTER | VALIGN_MIDDLE);
+                 (g.game.level <= 0) ? S(STR_LEAVE_START) : S(STR_LEAVE_Q),
+                 ALIGN_CENTER | VALIGN_MIDDLE);
+    if (g.game.level > 0) {
+      set_ui_font(g.f_title, COL_ACCENT);
+      DrawTextRect(24, 260, g.sw - 48, 70, game_rank_name(rank), ALIGN_CENTER | VALIGN_MIDDLE);
     }
   } else if (g.confirm_kind == CONFIRM_QUIT) {
     DrawTextRect(24, 180, g.sw - 48, 80, S(STR_MENU), ALIGN_CENTER | VALIGN_MIDDLE);
@@ -535,12 +509,11 @@ static void draw_confirm(void) {
     int slot = g.game.selected;
     char line[320];
     const char *ans = "";
-    DrawTextRect(24, 100, g.sw - 48, 90, S(STR_FINAL_Q), ALIGN_CENTER | VALIGN_MIDDLE);
+    DrawTextRect(24, 100, g.sw - 48, 90, S(STR_LOCK_Q), ALIGN_CENTER | VALIGN_MIDDLE);
     if (q && slot >= 0) ans = q->ans[game_canonical(&g.game, slot)][Tlang()];
     snprintf(line, sizeof(line), "%c:  %s", LETTER[slot < 0 ? 0 : slot], ans);
     set_ui_font(g.f_q, COL_INK);
     DrawTextRect(32, 210, g.sw - 64, 140, line, ALIGN_CENTER | VALIGN_TOP | HYPHENS);
-    (void)body;
   }
   g.yes_rect = mkrect(50, g.sh - 220, g.sw / 2 - 70, 80);
   g.no_rect = mkrect(g.sw / 2 + 20, g.sh - 220, g.sw / 2 - 70, 80);
@@ -557,13 +530,12 @@ static void draw_drum(void) {
 }
 
 static void draw_safe(void) {
-  char money[48];
-  game_format_money(game_prize_lang(&g.game), game_current_question_prize(&g.game), money,
-                    sizeof(money));
   fill_bg();
   set_ui_font(g.f_title, COL_INK);
   DrawTextRect(24, 140, g.sw - 48, 70, S(STR_SAFE_TITLE), ALIGN_CENTER | VALIGN_MIDDLE);
-  DrawTextRect(24, 230, g.sw - 48, 70, money, ALIGN_CENTER | VALIGN_MIDDLE);
+  set_ui_font(g.f_title, COL_ACCENT);
+  DrawTextRect(24, 230, g.sw - 48, 70, game_rank_name(game_rank_for_corrects(g.game.level + 1)),
+               ALIGN_CENTER | VALIGN_MIDDLE);
   set_ui_font(g.f_ui, COL_INK);
   DrawTextRect(32, 320, g.sw - 64, 120, S(STR_SAFE_BODY), ALIGN_CENTER | VALIGN_TOP | HYPHENS);
   g.ok_rect = mkrect(80, g.sh - 120, g.sw - 160, 80);
@@ -572,14 +544,13 @@ static void draw_safe(void) {
 }
 
 static void draw_top(void) {
-  char money[48];
-  game_format_money(game_prize_lang(&g.game), game_payout(&g.game), money, sizeof(money));
   fill_bg();
+  draw_meander(48);
   set_ui_font(g.f_title, COL_INK);
   DrawTextRect(20, 120, g.sw - 40, 80, S(STR_TOP), ALIGN_CENTER | VALIGN_MIDDLE);
   DrawTextRect(20, 220, g.sw - 40, 70, S(STR_WON), ALIGN_CENTER | VALIGN_MIDDLE);
-  set_ui_font(g.f_q, COL_INK);
-  DrawTextRect(20, 320, g.sw - 40, 70, money, ALIGN_CENTER | VALIGN_MIDDLE);
+  set_ui_font(g.f_q, COL_ACCENT);
+  DrawTextRect(20, 320, g.sw - 40, 70, game_rank_name(RANK_DOCTOR), ALIGN_CENTER | VALIGN_MIDDLE);
   draw_credit_footer();
   g.ok_rect = mkrect(80, g.sh - 120, g.sw - 160, 80);
   draw_choice(g.ok_rect, S(STR_MENU), 1);
@@ -587,17 +558,15 @@ static void draw_top(void) {
 }
 
 static void draw_reveal(void) {
-  char money[48], line[200];
-  long pay;
-  int i;
+  char line[200];
+  int rank, i;
   fill_bg();
   if (g.game.status == GAME_WALKED) {
-    pay = game_payout(&g.game);
-    game_format_money(game_prize_lang(&g.game), pay, money, sizeof(money));
+    rank = game_payout_rank(&g.game);
     set_ui_font(g.f_title, COL_INK);
     DrawTextRect(20, 140, g.sw - 40, 70, S(STR_YOU_LEAVE), ALIGN_CENTER | VALIGN_MIDDLE);
-    set_ui_font(g.f_q, COL_INK);
-    DrawTextRect(20, 230, g.sw - 40, 70, money, ALIGN_CENTER | VALIGN_MIDDLE);
+    set_ui_font(g.f_q, COL_ACCENT);
+    DrawTextRect(20, 230, g.sw - 40, 70, game_rank_name(rank), ALIGN_CENTER | VALIGN_MIDDLE);
     g.ok_rect = mkrect(80, g.sh - 120, g.sw - 160, 80);
     draw_choice(g.ok_rect, S(STR_MENU), 1);
     FullUpdate();
@@ -607,15 +576,14 @@ static void draw_reveal(void) {
     const Question *q = game_question(&g.game);
     int cs = game_correct_slot(&g.game);
     const char *ans = "";
-    pay = game_payout(&g.game);
-    game_format_money(game_prize_lang(&g.game), pay, money, sizeof(money));
-    set_ui_font(g.f_title, COL_RED);
+    rank = game_payout_rank(&g.game);
+    set_ui_font(g.f_title, COL_ACCENT);
     DrawTextRect(20, 24, g.sw - 40, 50, S(STR_WRONG), ALIGN_CENTER | VALIGN_MIDDLE);
     if (q) ans = q->ans[game_canonical(&g.game, cs)][Tlang()];
     snprintf(line, sizeof(line), "%s %c: %s", S(STR_CORRECT_WAS), LETTER[cs], ans);
     set_ui_font(g.f_ui, COL_INK);
     DrawTextRect(24, 80, g.sw - 48, 90, line, ALIGN_CENTER | VALIGN_TOP | HYPHENS);
-    snprintf(line, sizeof(line), "%s: %s", S(STR_YOU_WIN), money);
+    snprintf(line, sizeof(line), "%s: %s", S(STR_YOU_HOLD), game_rank_name(rank));
     set_ui_font(g.f_q, COL_INK);
     DrawTextRect(20, 170, g.sw - 40, 44, line, ALIGN_CENTER | VALIGN_MIDDLE);
     layout_play();
@@ -631,11 +599,10 @@ static void draw_reveal(void) {
     FullUpdate();
     return;
   }
-  set_ui_font(g.f_title, COL_GREEN);
+  set_ui_font(g.f_title, COL_OLIVE);
   DrawTextRect(20, 40, g.sw - 40, 60, S(STR_CORRECT), ALIGN_CENTER | VALIGN_MIDDLE);
-  game_format_money(game_prize_lang(&g.game), game_current_question_prize(&g.game), money,
-                    sizeof(money));
-  snprintf(line, sizeof(line), "%s: %s", S(STR_YOU_WIN), money);
+  snprintf(line, sizeof(line), "%s: %s", S(STR_YOU_HOLD),
+           game_rank_name(game_rank_for_corrects(g.game.level + 1)));
   set_ui_font(g.f_q, COL_INK);
   DrawTextRect(20, 110, g.sw - 40, 50, line, ALIGN_CENTER | VALIGN_MIDDLE);
   layout_play();
@@ -836,32 +803,31 @@ static void handle_play_tap(int x, int y) {
     }
   }
   if (hit(x, y, g.life_rect[0])) {
-    if (game_use_5050(&g.game)) {
+    if (game_use_nota(&g.game)) {
       save_state();
+      g.overlay = OV_NOTA;
       draw_play(0);
     }
     return;
   }
   if (hit(x, y, g.life_rect[1])) {
-    if (game_use_phone(&g.game)) {
+    if (game_use_una(&g.game)) {
       save_state();
-      g.overlay = OV_PHONE;
       draw_play(0);
     }
     return;
   }
   if (hit(x, y, g.life_rect[2])) {
-    if (game_use_audience(&g.game)) {
+    if (game_use_alia(&g.game)) {
       save_state();
-      g.overlay = OV_AUDIENCE;
       draw_play(0);
     }
     return;
   }
-  if (hit(x, y, g.prize_rect)) {
+  if (hit(x, y, g.rank_rect)) {
     g.return_screen = UI_PLAY;
-    g.screen = UI_LADDER;
-    draw_ladder();
+    g.screen = UI_RANKS;
+    draw_ranks();
     return;
   }
   if (hit(x, y, g.walk_rect)) {
@@ -902,16 +868,16 @@ static void handle_tap(int x, int y) {
     return;
   }
   if (g.screen == UI_STAKE) {
-    if (hit(x, y, g.prize_rect)) {
+    if (hit(x, y, g.rank_rect)) {
       g.return_screen = UI_STAKE;
-      g.screen = UI_LADDER;
-      draw_ladder();
+      g.screen = UI_RANKS;
+      draw_ranks();
     } else if (hit(x, y, g.ok_rect)) {
       go_play();
     }
     return;
   }
-  if (g.screen == UI_LADDER) {
+  if (g.screen == UI_RANKS) {
     if (hit(x, y, g.ok_rect)) {
       g.screen = g.return_screen;
       if (g.screen == UI_STAKE) draw_stake();
@@ -973,7 +939,7 @@ static void redraw_current(void) {
   else if (g.screen == UI_HELP) draw_help();
   else if (g.screen == UI_SCORES) draw_scores();
   else if (g.screen == UI_STAKE) draw_stake();
-  else if (g.screen == UI_LADDER) draw_ladder();
+  else if (g.screen == UI_RANKS) draw_ranks();
   else if (g.screen == UI_PLAY) draw_play(0);
   else if (g.screen == UI_CONFIRM) draw_confirm();
   else if (g.screen == UI_DRUM) draw_drum();
@@ -1000,7 +966,7 @@ static int main_handler(int type, int par1, int par2) {
     g.f_ans = OpenFont(DEFAULTFONT, FONT_ANS, 1);
     g.f_ui = OpenFont(DEFAULTFONT, FONT_UI, 1);
     g.f_small = OpenFont(DEFAULTFONT, FONT_SMALL, 1);
-    g.f_ladder = OpenFont(DEFAULTFONT, FONT_LADDER, 1);
+    g.f_rank = OpenFont(DEFAULTFONT, FONT_LADDER, 1);
 
     SetPanelType(0);
     g.splash = 1;
@@ -1100,7 +1066,7 @@ static int main_handler(int type, int par1, int par2) {
       }
       return 0;
     }
-    if (g.screen == UI_SCORES || g.screen == UI_LADDER || g.screen == UI_STAKE ||
+    if (g.screen == UI_SCORES || g.screen == UI_RANKS || g.screen == UI_STAKE ||
         g.screen == UI_SAFE || g.screen == UI_TOP) {
       if (key == KEY_BACK || key == KEY_OK || key == KEY_MENU)
         handle_tap(g.ok_rect.x + 2, g.ok_rect.y + 2);

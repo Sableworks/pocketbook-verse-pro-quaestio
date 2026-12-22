@@ -1,57 +1,57 @@
-# PocketBook Verse Pro Color — Quiz Ladder
+# PocketBook Verse Pro Color — Quaestio
 
-**Quiz Ladder** is an original fifteen-rung quiz for the **PocketBook Verse Pro Color (B300)**. Built with InkView / SDK 6. Other PocketBook models are untested — use at your own risk.
+**Quaestio** is an original examination quiz for the **PocketBook Verse Pro Color (B300)**. Built with InkView / SDK 6. Other PocketBook models are untested — use at your own risk.
 
 The default language is **English**. Polish and German can be switched in the Language menu.
 
 ## Download
 
-**[Download the latest release](https://github.com/Sableworks/pocketbook-verse-pro-quiz-ladder/releases/latest)** — ZIP with `quizladder.app` and `quizladder.png`, ready for your PocketBook. No build tools required.
+**[Download the latest release](https://github.com/Sableworks/pocketbook-verse-pro-quaestio/releases/latest)** — ZIP with `quaestio.app` and `quaestio.png`, ready for your PocketBook. No build tools required.
 
 (GitHub does not allow uploading bare `.app` files, so the binary ships inside a ZIP.)
 
 ## Install on device
 
-1. Download the ZIP from the [latest release](https://github.com/Sableworks/pocketbook-verse-pro-quiz-ladder/releases/latest) and unzip it.
+1. Download the ZIP from the [latest release](https://github.com/Sableworks/pocketbook-verse-pro-quaestio/releases/latest) and unzip it.
 2. Connect the PocketBook via USB (PC Link / mass storage).
-3. Copy `quizladder.app` **and** `quizladder.png` to `applications/` on device storage (`/mnt/ext1/applications/`).
+3. Copy `quaestio.app` **and** `quaestio.png` to `applications/` on device storage (`/mnt/ext1/applications/`).
 4. **Disconnect USB** (important — with PC Link active, apps often cannot see files).
-5. Launch **Quiz Ladder** from the applications menu.
+5. Launch **Quaestio** from the applications menu.
 
-Home saves an in-progress run. The next launch offers **Resume**. Language, question memory, stats, and high scores (amount + currency + date) live in `/mnt/ext1/.quizladder.ini`.
+Home saves a sitting in progress. The next launch offers **Resume**. Language, question memory, stats, and the roll of honour live in `/mnt/ext1/.quaestio.ini`.
 
 ## How it plays
 
-Fifteen questions, each harder than the last. A **stake** screen names the prize, then you confirm before the answer locks. Safe havens (questions 5 and 10) get their own beat. Home does not throw the run away.
+Twelve questions, each harder than the last. A short summons names the rank you sit for, then you seal an answer. After questions 3 and 9 a rank is conferred and kept. Home does not throw the sitting away.
 
-The play screen keeps the question plus A–D and three help icons. The full prize ladder opens when you tap the prize. Phone and audience stay on the same question as an overlay. Changing A–D uses a partial refresh so the panel does not flash the whole page.
+The play screen keeps the question plus A–D and three helps. The roll of ranks opens when you tap the rank line. Nota stays on the same question as a margin note. Changing A–D uses a partial refresh so the panel does not flash the whole page.
 
 | Help | What it does |
 | --- | --- |
-| **50:50** | Two wrong answers disappear |
-| **Phone** | A hint — less reliable on later questions |
-| **Audience** | A vote — also weaker near the top |
+| **Nota** | One line of context. The answer is still yours to find |
+| **Una** | One wrong answer is struck |
+| **Alia** | This question is set aside; another of the same step appears |
 
-Walk away to keep the last prize you won. A wrong answer drops you to the last **safe haven** (question 5 or 10). Miss before question 5 and you leave with nothing.
+Leave to keep the rank you already hold. A wrong answer returns you to the last conferred rank. Miss before question 3 and you leave as **Discipulus**.
 
-Prize amounts follow familiar cash ladders: US dollars in English, Polish złoty, German euros.
+Ranks, in order: **Discipulus**, **Scholaris**, **Baccalaureus**, **Magister**, **Doctor**.
 
-The question bank has **20+ unique items per rung** (hundreds in total), in all three languages. The game avoids recently used questions so replay is not the same fifteen items.
+The question bank has **20+ unique items per step** (hundreds in total), in all three languages. The game avoids recently used questions so a new sitting is not the same twelve items.
 
 ## Controls
 
 | Action | Gesture / key |
 | --- | --- |
 | Choose A–D | Tap an answer, or **◄ / ►** |
-| Confirm | **Confirm** button, or **OK** |
-| Helps | Tap 50:50 / Phone / Audience |
-| Walk away | **Walk away**, or **Back** |
-| Menu | **Menu** (progress is saved) |
+| Seal | **Seal** button, or **OK** |
+| Helps | Tap Nota / Una / Alia |
+| Leave | **Leave**, or **Back** |
+| Hall | **Menu** (progress is saved) |
 | Exit app | **Home** |
 
 ## Build from source (optional)
 
-Only needed if you want to modify or rebuild the app. End users should use the [prebuilt release](https://github.com/Sableworks/pocketbook-verse-pro-quiz-ladder/releases/latest).
+Only needed if you want to modify or rebuild the app. End users should use the [prebuilt release](https://github.com/Sableworks/pocketbook-verse-pro-quaestio/releases/latest).
 
 The Docker image is the PocketBook ARM toolchain (`SDK-B300` 6.8). On Apple Silicon, force `linux/amd64`.
 
@@ -70,11 +70,11 @@ First-time image (downloads the SDK):
 docker build --platform linux/amd64 -t pb-rsvp-builder .
 ```
 
-Output: `build/quizladder.app` and `build/quizladder.png`.
+Output: `build/quaestio.app` and `build/quaestio.png`.
 
 ## Host tests (optional)
 
-Game logic (ladder, helps, languages, question bank) without InkView:
+Game logic (ranks, helps, languages, question bank) without InkView:
 
 ```bash
 python3 scripts/gen_questions.py
