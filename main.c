@@ -1,4 +1,6 @@
 #include "inkview.h"
+#include "sable_mark.h"
+#include "game_logo.h"
 
 #ifndef KEY_HOME
 #define KEY_HOME 0x1a
@@ -14,7 +16,8 @@
 
 #define APP_CREDIT "made by Mateusz Blumensztajn (Sableworks)"
 #define SAVE_FILE FLASHDIR "/.quaestio.ini"
-#define SPLASH_MS 1400
+#define SPLASH_BRAND_MS 800
+#define SPLASH_GAME_MS 900
 #define DRUM_MS 750
 #define SPLASH_TIMER "q_splash"
 #define DRUM_TIMER "q_drum"
@@ -64,9 +67,10 @@ enum { OV_NONE = 0, OV_NOTA = 1 };
 
 static struct {
   int sw, sh;
-  ifont *f_title, *f_q, *f_ans, *f_ui, *f_small, *f_rank;
+  ifont *f_title, *f_q, *f_ans, *f_ui, *f_small, *f_rank, *f_credit;
   int screen, return_screen;
   int splash;
+  int splash_phase;
   int confirm_kind;
   int last_correct;
   int menu_sel;
@@ -152,7 +156,8 @@ static void close_fonts(void) {
   if (g.f_ui) CloseFont(g.f_ui);
   if (g.f_small) CloseFont(g.f_small);
   if (g.f_rank) CloseFont(g.f_rank);
-  g.f_title = g.f_q = g.f_ans = g.f_ui = g.f_small = g.f_rank = NULL;
+  if (g.f_credit) CloseFont(g.f_credit);
+  g.f_title = g.f_q = g.f_ans = g.f_ui = g.f_small = g.f_rank = g.f_credit = NULL;
 }
 
 static void draw_credit_footer(void) {
@@ -184,15 +189,48 @@ static void layout_menu_buttons(int n, int top) {
   for (i = 0; i < n; i++) g.menu_rect[i] = mkrect(x, top + i * (bh + gap), w, bh);
 }
 
+static struct {
+  unsigned short width, height, depth, scanline;
+  unsigned char data[SABLE_MARK_HEIGHT * SABLE_MARK_SCANLINE];
+} sable_mark;
+
+static struct {
+  unsigned short width, height, depth, scanline;
+  unsigned char data[GAME_LOGO_HEIGHT * GAME_LOGO_SCANLINE];
+} game_logo;
+
+static void init_splash_logos(void) {
+  sable_mark.width = SABLE_MARK_W;
+  sable_mark.height = SABLE_MARK_HEIGHT;
+  sable_mark.depth = SABLE_MARK_DEPTH;
+  sable_mark.scanline = SABLE_MARK_SCANLINE;
+  memcpy(sable_mark.data, sable_mark_data, sizeof(sable_mark_data));
+  game_logo.width = GAME_LOGO_W;
+  game_logo.height = GAME_LOGO_HEIGHT;
+  game_logo.depth = GAME_LOGO_DEPTH;
+  game_logo.scanline = GAME_LOGO_SCANLINE;
+  memcpy(game_logo.data, game_logo_data, sizeof(game_logo_data));
+}
+
+static void draw_centered_logo(const ibitmap *logo) {
+  int x = (g.sw - logo->width) / 2;
+  int y = (g.sh - logo->height) / 2;
+  DrawBitmap(x, y, logo);
+}
+
 static void draw_splash(void) {
   fill_bg();
-  draw_meander(48);
-  set_ui_font(g.f_title, COL_INK);
-  DrawTextRect(24, g.sh / 2 - 140, g.sw - 48, 90, S(STR_APP), ALIGN_CENTER | VALIGN_MIDDLE);
-  set_ui_font(g.f_ui, COL_INK);
-  DrawTextRect(32, g.sh / 2 - 30, g.sw - 64, 70, S(STR_TAGLINE), ALIGN_CENTER | VALIGN_TOP);
-  draw_meander(g.sh - 88);
-  draw_credit_footer();
+  if (g.splash_phase == 0) {
+    draw_centered_logo((const ibitmap *)&sable_mark);
+    if (g.f_credit) {
+      int credit_w;
+      SetFont(g.f_credit, DGRAY);
+      credit_w = StringWidth("made by Mateusz Blumensztajn");
+      DrawString((g.sw - credit_w) / 2, g.sh - 56, "made by Mateusz Blumensztajn");
+    }
+  } else {
+    draw_centered_logo((const ibitmap *)&game_logo);
+  }
   FullUpdate();
 }
 
@@ -672,7 +710,18 @@ static void splash_finish(void) {
   go_menu();
 }
 
-static void splash_timer(void) { splash_finish(); }
+static void splash_advance(void) {
+  if (!g.splash) return;
+  if (g.splash_phase == 0) {
+    g.splash_phase = 1;
+    draw_splash();
+    SetHardTimer(SPLASH_TIMER, splash_timer, SPLASH_GAME_MS);
+    return;
+  }
+  splash_finish();
+}
+
+static void splash_timer(void) { splash_advance(); }
 
 static void drum_timer(void);
 
@@ -967,13 +1016,15 @@ static int main_handler(int type, int par1, int par2) {
     g.f_ui = OpenFont(DEFAULTFONT, FONT_UI, 1);
     g.f_small = OpenFont(DEFAULTFONT, FONT_SMALL, 1);
     g.f_rank = OpenFont(DEFAULTFONT, FONT_LADDER, 1);
+    g.f_credit = OpenFont(DEFAULTFONT, 18, 1);
 
     SetPanelType(0);
+    init_splash_logos();
     g.splash = 1;
+    g.splash_phase = 0;
     g.screen = UI_SPLASH;
     draw_splash();
-    SetWeakTimer(SPLASH_TIMER, splash_timer, SPLASH_MS);
-    SetHardTimer(SPLASH_TIMER "_h", splash_timer, SPLASH_MS);
+    SetHardTimer(SPLASH_TIMER, splash_timer, SPLASH_BRAND_MS);
     return 0;
   }
 
