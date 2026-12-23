@@ -177,7 +177,8 @@ static void draw_life_icon(irect r, int kind, int used) {
   draw_frame(r.x, r.y, r.w, r.h, used ? COL_WASH : COL_PANEL, used ? COL_MUTED : COL_LINE);
   set_ui_font(g.f_ui, used ? COL_MUTED : COL_INK);
   DrawTextRect(r.x, r.y, r.w, r.h, lab, ALIGN_CENTER | VALIGN_MIDDLE);
-  if (used) draw_x(r.x, r.y, r.w, r.h);
+  /* Nota stays readable after use, so it is washed but not crossed out. */
+  if (used && kind != 0) draw_x(r.x, r.y, r.w, r.h);
 }
 
 static void layout_menu_buttons(int n, int top) {
@@ -329,8 +330,8 @@ static void draw_scores(void) {
     y = 124;
     for (i = 0; i < g.game.score_n; i++) {
       game_format_date(g.game.scores[i].when, date, sizeof(date));
-      snprintf(line, sizeof(line), "%d.  %s   ·   %s", i + 1,
-               game_rank_name(g.game.scores[i].rank), date);
+      snprintf(line, sizeof(line), "%d.  %s   ·   %d/12   ·   %s", i + 1,
+               game_rank_name(g.game.scores[i].rank), g.game.scores[i].level, date);
       draw_frame(32, y, g.sw - 64, 52, COL_PANEL, COL_LINE);
       set_ui_font(g.f_ans, COL_INK);
       DrawTextRect(44, y, g.sw - 88, 52, line, ALIGN_LEFT | VALIGN_MIDDLE | DOTS);
@@ -421,6 +422,29 @@ static void layout_play(void) {
   }
 }
 
+static void layout_play_question(int *qy, int *qh) {
+  const Question *q = game_question(&g.game);
+  const char *qt = (q && q->text[Tlang()]) ? q->text[Tlang()] : "";
+  int m = 16, y, text_h, max_qh, ah, gap, ans_top, max_top, i;
+  layout_play();
+  y = g.life_rect[0].y + g.life_rect[0].h + 10;
+  g.rank_rect = mkrect(m, y, g.sw - 2 * m, 36);
+  y += 40;
+  set_ui_font(g.f_q, COL_INK);
+  text_h = TextRectHeight(g.sw - 2 * m - 24, qt, ALIGN_LEFT | HYPHENS);
+  max_qh = g.a_rect[0].y - y - 10;
+  *qh = text_h + 28;
+  if (*qh < 110) *qh = 110;
+  if (*qh > max_qh) *qh = max_qh;
+  *qy = y;
+  ah = g.a_rect[0].h;
+  gap = 10;
+  ans_top = y + *qh + 16;
+  max_top = g.walk_rect.y - 12 - 4 * ah - 3 * gap;
+  if (ans_top > max_top) ans_top = max_top;
+  for (i = 0; i < 4; i++) g.a_rect[i].y = ans_top + i * (ah + gap);
+}
+
 static void draw_answer_slot(int slot, int reveal) {
   const Question *q = game_question(&g.game);
   irect r = g.a_rect[slot];
@@ -454,7 +478,7 @@ static void draw_answer_slot(int slot, int reveal) {
   snprintf(line, sizeof(line), "%s%c:  %s", mark, LETTER[slot], ans ? ans : "");
   draw_frame(r.x, r.y, r.w, r.h, fill, COL_LINE);
   set_ui_font(g.f_ans, tc);
-  DrawTextRect(r.x + 12, r.y, r.w - 24, r.h, line, ALIGN_LEFT | VALIGN_MIDDLE | DOTS);
+  DrawTextRect(r.x + 12, r.y + 4, r.w - 24, r.h - 8, line, ALIGN_LEFT | VALIGN_MIDDLE | HYPHENS);
 }
 
 static void draw_play_chrome(int reveal) {
@@ -462,7 +486,7 @@ static void draw_play_chrome(int reveal) {
   char head[96], qn[48];
   int m = 16, y, qh, i;
 
-  layout_play();
+  layout_play_question(&y, &qh);
   for (i = 0; i < 3; i++) {
     int used = (i == 0) ? g.game.used_nota : (i == 1) ? g.game.used_una : g.game.used_alia;
     draw_life_icon(g.life_rect[i], i, used);
@@ -470,15 +494,11 @@ static void draw_play_chrome(int reveal) {
   snprintf(qn, sizeof(qn), S(STR_Q_OF), g.game.level + 1);
   snprintf(head, sizeof(head), "%s   ·   %s", qn,
            game_rank_name(game_rank_for_corrects(g.game.level + 1)));
-  y = g.life_rect[0].y + g.life_rect[0].h + 10;
-  g.rank_rect = mkrect(m, y, g.sw - 2 * m, 36);
   set_ui_font(g.f_small, COL_INK);
   DrawTextRect(g.rank_rect.x, g.rank_rect.y, g.rank_rect.w, g.rank_rect.h, head,
                ALIGN_CENTER | VALIGN_MIDDLE);
-  y += 40;
-  qh = g.a_rect[0].y - y - 10;
-  draw_frame(m, y, g.sw - 2 * m, qh, COL_PANEL, COL_LINE);
   q = game_question(&g.game);
+  draw_frame(m, y, g.sw - 2 * m, qh, COL_PANEL, COL_LINE);
   draw_wrapped(g.f_q, COL_INK, m + 12, y + 8, g.sw - 2 * m - 24, qh - 16,
                (q && q->text[Tlang()]) ? q->text[Tlang()] : "",
                ALIGN_LEFT | VALIGN_TOP | HYPHENS);
@@ -511,8 +531,8 @@ static void draw_play(int reveal) {
 }
 
 static void redraw_answers_partial(void) {
-  int i, y0, y1;
-  layout_play();
+  int i, y0, y1, qy, qh;
+  layout_play_question(&qy, &qh);
   y0 = g.a_rect[0].y;
   y1 = g.lock_rect.y + g.lock_rect.h;
   FillArea(0, y0, g.sw, y1 - y0, COL_BG);

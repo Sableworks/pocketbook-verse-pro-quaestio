@@ -81,11 +81,29 @@ def emit(path: str, bank: list) -> None:
     )
 
 
+def dedupe_bank(bank: list) -> list:
+    """Keep the first copy of an English question across the whole sitting."""
+    seen: set[str] = set()
+    out = []
+    for qs in bank:
+        kept = []
+        for q in qs:
+            key = q[0].strip().lower()
+            if key in seen:
+                continue
+            seen.add(key)
+            kept.append(q)
+        if len(kept) < 20:
+            raise SystemExit(f"level dropped below 20 questions after dedupe: {len(kept)}")
+        out.append(kept)
+    return out
+
+
 def merge_twelve(src: list) -> list:
     """Fold fifteen source banks into twelve examination steps."""
     if len(src) != 15:
         raise SystemExit("expected 15 source levels")
-    return [
+    return dedupe_bank([
         src[0],
         src[1],
         src[2],
@@ -98,7 +116,7 @@ def merge_twelve(src: list) -> list:
         src[10] + src[11],
         src[12] + src[13],
         src[14],
-    ]
+    ])
 
 
 if __name__ == "__main__":

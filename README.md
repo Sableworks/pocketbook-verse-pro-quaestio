@@ -4,6 +4,8 @@
 
 The default language is **English**. Polish and German can be switched in the Language menu.
 
+Launch shows the Sableworks logo, then the Quaestio logo, then the menu.
+
 ## Download
 
 **[Download the latest release](https://github.com/Sableworks/pocketbook-verse-pro-quaestio/releases/latest)** — ZIP with `quaestio.app` and `quaestio.png`, ready for your PocketBook. No build tools required.

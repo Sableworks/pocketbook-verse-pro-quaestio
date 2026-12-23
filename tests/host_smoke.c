@@ -9,6 +9,8 @@
 #include <string.h>
 #include <unistd.h>
 
+#include "../questions.h"
+
 static int fails;
 
 static void ok(int cond, const char *name) {
@@ -104,6 +106,63 @@ static int test_alia(void) {
   if (g.q_index == first) return 0;
   if (game_use_alia(&g)) return 0;
   return g.level == 0;
+}
+
+static int hidden_count(const Game *g) {
+  int i, n = 0;
+  for (i = 0; i < 4; i++) {
+    if (game_slot_hidden(g, i)) n++;
+  }
+  return n;
+}
+
+static int test_alia_keeps_una(void) {
+  Game g;
+  game_init(&g, LANG_EN, 21);
+  game_new_round(&g);
+  if (!game_use_una(&g)) return 0;
+  if (hidden_count(&g) != 1) return 0;
+  if (!game_use_alia(&g)) return 0;
+  if (!g.used_una || !g.used_alia) return 0;
+  if (hidden_count(&g) != 1) return 0;
+  if (game_slot_hidden(&g, game_correct_slot(&g))) return 0;
+  return 1;
+}
+
+static int test_unique_questions(void) {
+  int L, i, M, j;
+  for (L = 0; L < N_LEVELS; L++) {
+    for (i = 0; i < questions_count(L); i++) {
+      const char *a = questions_get(L, i)->text[LANG_EN];
+      for (M = L; M < N_LEVELS; M++) {
+        int start = (M == L) ? i + 1 : 0;
+        for (j = start; j < questions_count(M); j++) {
+          const char *b = questions_get(M, j)->text[LANG_EN];
+          if (a && b && strcmp(a, b) == 0) return 0;
+        }
+      }
+    }
+  }
+  return 1;
+}
+
+static int test_load_sanitizes(void) {
+  Game a, b;
+  const char *path = "tests/_smoke_quaestio_bad.ini";
+  FILE *f = fopen(path, "w");
+  if (!f) return 0;
+  fprintf(f, "lang=99\nstatus=99\nlevel=3\nq_index=1\nselected=9\n");
+  fprintf(f, "order=1,1,1,1\nhidden=1,1,1,1\nin_progress=1\n");
+  fclose(f);
+  game_init(&b, LANG_EN, 1);
+  if (!game_load(&b, path)) return 0;
+  unlink(path);
+  if (b.lang != LANG_EN) return 0;
+  if (b.order[0] == b.order[1]) return 0;
+  if (b.selected != -1) return 0;
+  if (b.hidden[0] && b.hidden[1] && b.hidden[2] && b.hidden[3]) return 0;
+  (void)a;
+  return 1;
 }
 
 static int test_walk_and_wrong(void) {
@@ -220,6 +279,9 @@ int main(void) {
   ok(test_una(), "una");
   ok(test_nota(), "nota");
   ok(test_alia(), "alia");
+  ok(test_alia_keeps_una(), "alia keeps una");
+  ok(test_unique_questions(), "unique questions");
+  ok(test_load_sanitizes(), "load sanitizes");
   ok(test_walk_and_wrong(), "leave / conferred rank");
   ok(test_full_unique_game(), "12 correct");
   ok(test_wrong_lock(), "wrong answer");

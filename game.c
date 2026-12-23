@@ -304,16 +304,21 @@ int game_use_nota(Game *g) {
   return 1;
 }
 
-int game_use_una(Game *g) {
+static int hide_one_wrong(Game *g) {
   int wrong[N_ANSWERS];
   int n = 0, i;
-  if (g->status != GAME_PLAYING || g->used_una) return 0;
   for (i = 0; i < N_ANSWERS; i++) {
     if (!g->hidden[i] && i != game_correct_slot(g)) wrong[n++] = i;
   }
   if (n < 1) return 0;
   g->hidden[wrong[rand_n(g, n)]] = 1;
   if (g->selected >= 0 && g->hidden[g->selected]) g->selected = -1;
+  return 1;
+}
+
+int game_use_una(Game *g) {
+  if (g->status != GAME_PLAYING || g->used_una) return 0;
+  if (!hide_one_wrong(g)) return 0;
   g->used_una = 1;
   return 1;
 }
@@ -325,6 +330,8 @@ int game_use_alia(Game *g) {
   prev = g->q_index;
   deal_question(g, prev);
   g->used_alia = 1;
+  /* Una stays spent, so the replacement question keeps one wrong answer struck. */
+  if (g->used_una) hide_one_wrong(g);
   return 1;
 }
 
@@ -364,8 +371,10 @@ void game_add_score(Game *g, int rank, long when, int lang, int level) {
 int game_save(const Game *g, const char *path) {
   FILE *f;
   int L, i;
+  char tmp[512];
   if (!path) return 0;
-  f = fopen(path, "w");
+  if (snprintf(tmp, sizeof(tmp), "%s.tmp", path) >= (int)sizeof(tmp)) return 0;
+  f = fopen(tmp, "w");
   if (!f) return 0;
   fprintf(f, "lang=%d\n", g->lang);
   fprintf(f, "run_lang=%d\n", g->run_lang);
@@ -397,8 +406,66 @@ int game_save(const Game *g, const char *path) {
     }
     fputc('\n', f);
   }
-  fclose(f);
+  if (fclose(f) != 0) {
+    remove(tmp);
+    return 0;
+  }
+  if (rename(tmp, path) != 0) {
+    remove(tmp);
+    return 0;
+  }
   return 1;
+}
+
+static int order_is_perm(const int *order) {
+  int seen[N_ANSWERS] = {0, 0, 0, 0};
+  int i;
+  for (i = 0; i < N_ANSWERS; i++) {
+    if (order[i] < 0 || order[i] >= N_ANSWERS || seen[order[i]]) return 0;
+    seen[order[i]] = 1;
+  }
+  return 1;
+}
+
+static void sanitize_loaded(Game *g) {
+  int i, hidden_n = 0;
+  if (g->lang < 0 || g->lang >= N_LANGS) g->lang = LANG_EN;
+  if (g->run_lang < 0 || g->run_lang >= N_LANGS) g->run_lang = g->lang;
+  if (g->games_played < 0) g->games_played = 0;
+  if (g->best_level < 0) g->best_level = 0;
+  if (g->best_level > N_LEVELS) g->best_level = N_LEVELS;
+  if (g->doctors < 0) g->doctors = 0;
+  if (g->status < GAME_PLAYING || g->status > GAME_WALKED) g->status = GAME_PLAYING;
+  if (g->level < 0 || g->level >= N_LEVELS) {
+    g->in_progress = 0;
+    g->level = 0;
+  } else {
+    int n = questions_count(g->level);
+    if (g->q_index < 0 || g->q_index >= n) g->in_progress = 0;
+  }
+  if (!order_is_perm(g->order)) {
+    for (i = 0; i < N_ANSWERS; i++) g->order[i] = i;
+  }
+  for (i = 0; i < N_ANSWERS; i++) {
+    g->hidden[i] = g->hidden[i] ? 1 : 0;
+    hidden_n += g->hidden[i];
+  }
+  if (hidden_n >= N_ANSWERS) {
+    for (i = 0; i < N_ANSWERS; i++) g->hidden[i] = 0;
+  }
+  if (g->selected < -1 || g->selected >= N_ANSWERS) g->selected = -1;
+  if (g->selected >= 0 && g->hidden[g->selected]) g->selected = -1;
+  if (g->score_n < 0) g->score_n = 0;
+  if (g->score_n > N_SCORES) g->score_n = N_SCORES;
+  for (i = 0; i < g->score_n; i++) {
+    if (g->scores[i].rank < 0) g->scores[i].rank = 0;
+    if (g->scores[i].rank >= N_RANKS) g->scores[i].rank = N_RANKS - 1;
+    if (g->scores[i].lang < 0 || g->scores[i].lang >= N_LANGS) g->scores[i].lang = LANG_EN;
+    if (g->scores[i].level < 0) g->scores[i].level = 0;
+    if (g->scores[i].level > N_LEVELS) g->scores[i].level = N_LEVELS;
+  }
+  if (g->status != GAME_PLAYING) g->in_progress = 0;
+  g->q_id = g->level * 1000 + g->q_index;
 }
 
 static void parse_used_line(Game *g, int level, const char *val) {
@@ -488,12 +555,6 @@ int game_load(Game *g, const char *path) {
     }
   }
   fclose(f);
-  if (g->level < 0 || g->level >= N_LEVELS) g->in_progress = 0;
-  else {
-    int n = questions_count(g->level);
-    if (g->q_index < 0 || g->q_index >= n) g->in_progress = 0;
-  }
-  if (g->status != GAME_PLAYING) g->in_progress = 0;
-  g->q_id = g->level * 1000 + g->q_index;
+  sanitize_loaded(g);
   return 1;
 }
